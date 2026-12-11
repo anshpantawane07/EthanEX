@@ -1,0 +1,153 @@
+brand,model,category,start,end,mileage
+Hero,Splendor Plus,Bike,2011,,60
+Hero,HF Deluxe,Bike,2010,,65
+Hero,Super Splendor,Bike,2011,,55
+Hero,Passion Pro,Bike,2010,2022,55
+Hero,Glamour,Bike,2010,,55
+Hero,Xtreme 160R,Bike,2020,,45
+Hero,Xtreme 125R,Bike,2024,,50
+Hero,Xpulse 200,Bike,2019,,40
+Hero,Karizma XMR,Bike,2023,,35
+Hero,Destini 125,Scooter,2018,,50
+Hero,Maestro Edge 125,Scooter,2015,,50
+Hero,Pleasure Plus,Scooter,2016,,55
+Honda,Shine,Bike,2010,,55
+Honda,SP 125,Bike,2017,,55
+Honda,Unicorn,Bike,2010,,50
+Honda,Livo,Bike,2015,,55
+Honda,Hornet 2.0,Bike,2020,,40
+Honda,CB350,Bike,2020,,35
+Honda,Activa,Scooter,2010,,50
+Honda,Activa 125,Scooter,2014,,45
+Honda,Dio,Scooter,2010,,50
+Bajaj,Platina 100,Bike,2010,,70
+Bajaj,CT 100,Bike,2010,,70
+Bajaj,Pulsar 125,Bike,2011,,50
+Bajaj,Pulsar 150,Bike,2010,,45
+Bajaj,Pulsar 220F,Bike,2010,,40
+Bajaj,Pulsar NS200,Bike,2012,,35
+Bajaj,Pulsar N160,Bike,2022,,45
+Bajaj,Pulsar N250,Bike,2021,,40
+Bajaj,Avenger 220,Bike,2010,,40
+Bajaj,Dominar 400,Bike,2016,,28
+TVS,Apache RTR 160,Bike,2010,,45
+TVS,Apache RTR 200 4V,Bike,2016,,38
+TVS,Raider 125,Bike,2021,,55
+TVS,Star City Plus,Bike,2010,,60
+TVS,Radeon,Bike,2018,,65
+TVS,Sport,Bike,2010,,70
+TVS,Jupiter,Scooter,2013,,50
+TVS,Jupiter 125,Scooter,2021,,48
+TVS,Ntorq 125,Scooter,2018,,45
+TVS,Scooty Pep Plus,Scooter,2010,,55
+Yamaha,FZ-S Fi,Bike,2014,,45
+Yamaha,R15,Bike,2011,,40
+Yamaha,MT-15,Bike,2019,,40
+Yamaha,FZ-X,Bike,2021,,45
+Yamaha,Fascino 125,Scooter,2015,,55
+Yamaha,RayZR 125,Scooter,2016,,50
+Yamaha,Aerox 155,Scooter,2022,,40
+Suzuki,Gixxer 155,Bike,2014,,45
+Suzuki,Gixxer SF 250,Bike,2019,,35
+Suzuki,V-Strom SX,Bike,2022,,30
+Suzuki,Access 125,Scooter,2010,,50
+Suzuki,Burgman Street 125,Scooter,2018,,45
+Suzuki,Avenis 125,Scooter,2022,,48
+Royal Enfield,Classic 350,Bike,2010,,35
+Royal Enfield,Bullet 350,Bike,2010,,35
+Royal Enfield,Meteor 350,Bike,2020,,35
+Royal Enfield,Hunter 350,Bike,2022,,36
+Royal Enfield,Himalayan,Bike,2016,,30
+Royal Enfield,Scram 411,Bike,2022,,30
+Royal Enfield,Interceptor 650,Bike,2018,,25
+Royal Enfield,Continental GT 650,Bike,2018,,25
+Royal Enfield,Super Meteor 650,Bike,2023,,25
+Royal Enfield,Shotgun 650,Bike,2024,,25
+Royal Enfield,Guerrilla 450,Bike,2024,,30
+KTM,Duke 125,Bike,2019,,40
+KTM,Duke 200,Bike,2012,,35
+KTM,Duke 390,Bike,2013,,28
+KTM,RC 200,Bike,2014,,35
+KTM,RC 390,Bike,2014,,28
+KTM,Adventure 390,Bike,2020,,28
+Triumph,Speed 400,Bike,2023,,30
+Harley-Davidson,X440,Bike,2023,,30
+Maruti Suzuki,Alto 800,Car,2012,2022,22
+Maruti Suzuki,Alto K10,Car,2010,,22
+Maruti Suzuki,S-Presso,Car,2019,,21
+Maruti Suzuki,Wagon R,Car,2013,,21
+Maruti Suzuki,Celerio,Car,2014,,21
+Maruti Suzuki,Swift,Car,2011,,19
+Maruti Suzuki,Dzire,Car,2012,,19
+Maruti Suzuki,Baleno,Car,2015,,19
+Maruti Suzuki,Ignis,Car,2017,,17
+Maruti Suzuki,Ciaz,Car,2014,,18
+Maruti Suzuki,Ertiga,Car,2012,,15
+Maruti Suzuki,XL6,Car,2019,,15
+Maruti Suzuki,Brezza,Car,2018,,16
+Maruti Suzuki,Fronx,Car,2023,,18
+Maruti Suzuki,Grand Vitara,Car,2022,,17
+Maruti Suzuki,Jimny,Car,2023,,14
+Maruti Suzuki,Eeco,Car,2010,,14
+Maruti Suzuki,Victoris,Car,2025,,18
+Hyundai,Santro,Car,2018,2022,18
+Hyundai,Grand i10 Nios,Car,2013,,18
+Hyundai,Xcent,Car,2014,2019,18
+Hyundai,Aura,Car,2020,,18
+Hyundai,i20,Car,2014,,18
+Hyundai,Venue,Car,2019,,17
+Hyundai,Exter,Car,2023,,19
+Hyundai,Creta,Car,2015,,15
+Hyundai,Verna,Car,2017,,17
+Hyundai,Alcazar,Car,2021,,14
+Tata,Nano,Car,2010,2018,22
+Tata,Zest,Car,2014,2019,17
+Tata,Tiago,Car,2016,,19
+Tata,Tigor,Car,2017,,19
+Tata,Altroz,Car,2020,,18
+Tata,Punch,Car,2021,,18
+Tata,Nexon,Car,2017,,16
+Tata,Curvv,Car,2024,,14
+Mahindra,XUV300,Car,2019,2024,16
+Mahindra,XUV 3XO,Car,2024,,16
+Mahindra,Thar,Car,2020,,11
+Mahindra,Scorpio-N,Car,2022,,12
+Mahindra,XUV700,Car,2021,,12
+Honda,City,Car,2014,,17
+Honda,Amaze,Car,2013,,18
+Honda,Jazz,Car,2015,2022,17
+Honda,WR-V,Car,2017,2023,17
+Honda,Elevate,Car,2023,,15
+Toyota,Glanza,Car,2019,,19
+Toyota,Urban Cruiser Hyryder,Car,2022,,18
+Toyota,Rumion,Car,2023,,15
+Toyota,Taisor,Car,2024,,19
+Toyota,Innova Crysta,Car,2016,2023,11
+Toyota,Innova Hycross,Car,2022,,16
+Toyota,Yaris,Car,2018,2021,15
+Kia,Seltos,Car,2019,,15
+Kia,Sonet,Car,2020,,17
+Kia,Carens,Car,2022,,14
+Kia,Syros,Car,2025,,17
+Renault,Kwid,Car,2015,,21
+Renault,Triber,Car,2019,,18
+Renault,Kiger,Car,2021,,18
+Renault,Duster,Car,2012,2022,14
+Nissan,Magnite,Car,2020,,18
+Volkswagen,Polo,Car,2010,2022,17
+Volkswagen,Vento,Car,2010,2022,16
+Volkswagen,Taigun,Car,2021,,15
+Volkswagen,Virtus,Car,2022,,16
+Skoda,Rapid,Car,2011,2022,16
+Skoda,Kushaq,Car,2021,,15
+Skoda,Slavia,Car,2022,,16
+Skoda,Kylaq,Car,2024,,18
+MG,Hector,Car,2019,,13
+MG,Astor,Car,2021,,14
+Citroen,C3,Car,2022,,18
+Citroen,Aircross,Car,2023,,16
+Citroen,Basalt,Car,2024,,18
+Ford,EcoSport,Car,2013,2021,14
+Ford,Figo,Car,2015,2021,17
+Ford,Aspire,Car,2015,2021,17
+Jeep,Compass,Car,2017,,12

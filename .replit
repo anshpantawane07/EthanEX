@@ -1,0 +1,2 @@
+# Replit: press Run. The app opens at the webview URL (it redirects to /app/).
+run = "cd backend && python -m uvicorn main:app --host 0.0.0.0 --port 8000"

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "st-001",
+    "name": "IOCL Shivajinagar Fuel Station",
+    "brand": "IOCL",
+    "lat": 18.5308,
+    "lng": 73.8475,
+    "available_blends": ["E10", "E20", "XP95"],
+    "primary_blend": "E20",
+    "price_per_litre": 104.77,
+    "last_verified": "2026-10-26 18:30",
+    "verified_reports_count": 42
+  },
+  {
+    "id": "st-002",
+    "name": "BPCL Deccan Gymkhana Pump",
+    "brand": "BPCL",
+    "lat": 18.5167,
+    "lng": 73.8412,
+    "available_blends": ["E10", "E20"],
+    "primary_blend": "E20",
+    "price_per_litre": 104.52,
+    "last_verified": "2026-10-27 08:10",
+    "verified_reports_count": 31
+  },
+  {
+    "id": "st-003",
+    "name": "HPCL Swargate Petrol Pump",
+    "brand": "HPCL",
+    "lat": 18.5018,
+    "lng": 73.8636,
+    "available_blends": ["E10"],
+    "primary_blend": "E10",
+    "price_per_litre": 105.14,
+    "last_verified": "2026-10-24 12:45",
+    "verified_reports_count": 18
+  },
+  {
+    "id": "st-004",
+    "name": "Shell Koregaon Park",
+    "brand": "Shell",
+    "lat": 18.5362,
+    "lng": 73.8939,
+    "available_blends": ["E10", "XP95"],
+    "primary_blend": "XP95",
+    "price_per_litre": 112.30,
+    "last_verified": "2026-10-25 19:20",
+    "verified_reports_count": 27
+  },
+  {
+    "id": "st-005",
+    "name": "IOCL Kothrud Fuel Centre",
+    "brand": "IOCL",
+    "lat": 18.5074,
+    "lng": 73.8077,
+    "available_blends": ["E10", "E20"],
+    "primary_blend": "E20",
+    "price_per_litre": 104.77,
+    "last_verified": "2026-10-26 09:05",
+    "verified_reports_count": 36
+  },
+  {
+    "id": "st-006",
+    "name": "BPCL Camp (MG Road) Pump",
+    "brand": "BPCL",
+    "lat": 18.5136,
+    "lng": 73.8786,
+    "available_blends": ["E10", "XP95"],
+    "primary_blend": "E10",
+    "price_per_litre": 104.52,
+    "last_verified": "2026-10-22 16:40",
+    "verified_reports_count": 12
+  },
+  {
+    "id": "st-007",
+    "name": "HPCL Pune Station Road",
+    "brand": "HPCL",
+    "lat": 18.5289,
+    "lng": 73.8744,
+    "available_blends": ["E10", "E20"],
+    "primary_blend": "E20",
+    "price_per_litre": 105.14,
+    "last_verified": "2026-10-27 07:30",
+    "verified_reports_count": 22
+  },
+  {
+    "id": "st-008",
+    "name": "Shell Baner Road",
+    "brand": "Shell",
+    "lat": 18.5590,
+    "lng": 73.7868,
+    "available_blends": ["E10", "E20", "XP95"],
+    "primary_blend": "XP95",
+    "price_per_litre": 111.85,
+    "last_verified": "2026-10-23 20:15",
+    "verified_reports_count": 15
+  }
+]

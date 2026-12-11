@@ -1,0 +1,4875 @@
+[
+  {
+    "id": "osm-node-1152599574",
+    "name": "BPCL fuel station",
+    "brand": "BPCL",
+    "lat": 18.712092,
+    "lng": 73.652158,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/1152599574"
+  },
+  {
+    "id": "osm-node-2502782321",
+    "name": "BPCL fuel station",
+    "brand": "BPCL",
+    "lat": 18.582501,
+    "lng": 73.987329,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/2502782321"
+  },
+  {
+    "id": "osm-node-9952188935",
+    "name": "BPCL fuel station",
+    "brand": "BPCL",
+    "lat": 18.342244,
+    "lng": 74.036252,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/9952188935"
+  },
+  {
+    "id": "osm-way-210718058",
+    "name": "BPCL fuel station",
+    "brand": "BPCL",
+    "lat": 18.507832,
+    "lng": 73.843936,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/210718058"
+  },
+  {
+    "id": "osm-way-210788895",
+    "name": "BPCL fuel station",
+    "brand": "BPCL",
+    "lat": 18.59839,
+    "lng": 73.82819,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/210788895"
+  },
+  {
+    "id": "osm-way-218422410",
+    "name": "BPCL fuel station",
+    "brand": "BPCL",
+    "lat": 18.529205,
+    "lng": 73.862951,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/218422410"
+  },
+  {
+    "id": "osm-node-13629179444",
+    "name": "Bharat Petrol",
+    "brand": "BPCL",
+    "lat": 18.53449,
+    "lng": 73.87919,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13629179444"
+  },
+  {
+    "id": "osm-node-4165758692",
+    "name": "Bharat Petrol Pump",
+    "brand": "BPCL",
+    "lat": 18.57297,
+    "lng": 73.834831,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/4165758692"
+  },
+  {
+    "id": "osm-node-13371273262",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.738583,
+    "lng": 73.634596,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13371273262"
+  },
+  {
+    "id": "osm-node-13595214019",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.483103,
+    "lng": 73.802369,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13595214019"
+  },
+  {
+    "id": "osm-node-13955632151",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.512793,
+    "lng": 73.880118,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13955632151"
+  },
+  {
+    "id": "osm-node-3504368176",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.482702,
+    "lng": 73.826623,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/3504368176"
+  },
+  {
+    "id": "osm-node-6987221285",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.737555,
+    "lng": 73.858149,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/6987221285"
+  },
+  {
+    "id": "osm-node-7031749438",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.679441,
+    "lng": 73.837028,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/7031749438"
+  },
+  {
+    "id": "osm-node-9100168658",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.743339,
+    "lng": 73.828122,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/9100168658"
+  },
+  {
+    "id": "osm-node-9204207098",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.54196,
+    "lng": 73.824467,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/9204207098"
+  },
+  {
+    "id": "osm-node-9520201461",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.543585,
+    "lng": 73.824434,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/9520201461"
+  },
+  {
+    "id": "osm-way-1162011103",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.661639,
+    "lng": 73.848994,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1162011103"
+  },
+  {
+    "id": "osm-way-1218703654",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.441795,
+    "lng": 73.779386,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1218703654"
+  },
+  {
+    "id": "osm-way-1299088057",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.456745,
+    "lng": 73.829494,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1299088057"
+  },
+  {
+    "id": "osm-way-1299088060",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.45677,
+    "lng": 73.829529,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1299088060"
+  },
+  {
+    "id": "osm-way-1299088065",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.451839,
+    "lng": 73.844369,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1299088065"
+  },
+  {
+    "id": "osm-way-1299088066",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.451895,
+    "lng": 73.84441,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1299088066"
+  },
+  {
+    "id": "osm-way-1504554807",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.626965,
+    "lng": 73.752636,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1504554807"
+  },
+  {
+    "id": "osm-way-202299533",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.52724,
+    "lng": 73.842605,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/202299533"
+  },
+  {
+    "id": "osm-way-250324218",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.49777,
+    "lng": 73.714187,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/250324218"
+  },
+  {
+    "id": "osm-way-262803648",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.639387,
+    "lng": 73.738335,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/262803648"
+  },
+  {
+    "id": "osm-way-281308013",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.526574,
+    "lng": 73.850815,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/281308013"
+  },
+  {
+    "id": "osm-way-289375520",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.502584,
+    "lng": 73.856616,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/289375520"
+  },
+  {
+    "id": "osm-way-359517097",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.594789,
+    "lng": 73.722972,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/359517097"
+  },
+  {
+    "id": "osm-way-359561623",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.638544,
+    "lng": 73.795895,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/359561623"
+  },
+  {
+    "id": "osm-way-365033389",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.603163,
+    "lng": 73.927323,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/365033389"
+  },
+  {
+    "id": "osm-way-615881315",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.638602,
+    "lng": 73.795804,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/615881315"
+  },
+  {
+    "id": "osm-way-619198981",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.621739,
+    "lng": 73.759588,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/619198981"
+  },
+  {
+    "id": "osm-way-627262106",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.733007,
+    "lng": 73.66749,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/627262106"
+  },
+  {
+    "id": "osm-way-667524679",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.53738,
+    "lng": 73.850783,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/667524679"
+  },
+  {
+    "id": "osm-way-808266829",
+    "name": "Bharat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.596507,
+    "lng": 73.740676,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/808266829"
+  },
+  {
+    "id": "osm-way-642141503",
+    "name": "Bharat Petroleum Fuel station",
+    "brand": "BPCL",
+    "lat": 18.532658,
+    "lng": 73.842564,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/642141503"
+  },
+  {
+    "id": "osm-node-13381071099",
+    "name": "Bharat petrol pump",
+    "brand": "BPCL",
+    "lat": 18.640702,
+    "lng": 73.850066,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13381071099"
+  },
+  {
+    "id": "osm-way-360257106",
+    "name": "D.J. Petroleum",
+    "brand": "BPCL",
+    "lat": 18.450029,
+    "lng": 73.892237,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/360257106"
+  },
+  {
+    "id": "osm-way-360266650",
+    "name": "Dharmavat Petrol Pump",
+    "brand": "BPCL",
+    "lat": 18.448715,
+    "lng": 73.904331,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/360266650"
+  },
+  {
+    "id": "osm-way-230078114",
+    "name": "Gogate Petrol Pump",
+    "brand": "BPCL",
+    "lat": 18.510061,
+    "lng": 73.833518,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/230078114"
+  },
+  {
+    "id": "osm-way-1102770572",
+    "name": "Kadu Patil Bharat Petroleum Petrol Pump",
+    "brand": "BPCL",
+    "lat": 18.456451,
+    "lng": 73.798958,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1102770572"
+  },
+  {
+    "id": "osm-way-218697331",
+    "name": "Kasat Petroleum",
+    "brand": "BPCL",
+    "lat": 18.50453,
+    "lng": 73.822377,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/218697331"
+  },
+  {
+    "id": "osm-node-674708235",
+    "name": "Kedari Petrol Pump",
+    "brand": "BPCL",
+    "lat": 18.486548,
+    "lng": 73.898661,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/674708235"
+  },
+  {
+    "id": "osm-way-359807988",
+    "name": "Koteshwar Petroleum",
+    "brand": "BPCL",
+    "lat": 18.616229,
+    "lng": 73.786743,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/359807988"
+  },
+  {
+    "id": "osm-way-218059567",
+    "name": "Kulkarni Petrol Pump",
+    "brand": "BPCL",
+    "lat": 18.513091,
+    "lng": 73.84474,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/218059567"
+  },
+  {
+    "id": "osm-node-10672275824",
+    "name": "Laxmi Petroleum (Bharat Petroleum)",
+    "brand": "BPCL",
+    "lat": 18.578162,
+    "lng": 73.716045,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/10672275824"
+  },
+  {
+    "id": "osm-way-1505092258",
+    "name": "Laxmi Petroleum (Bharat Petroleum)",
+    "brand": "BPCL",
+    "lat": 18.577979,
+    "lng": 73.716079,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1505092258"
+  },
+  {
+    "id": "osm-node-11406933645",
+    "name": "Lonkar Petrol Pump",
+    "brand": "BPCL",
+    "lat": 18.526656,
+    "lng": 73.954416,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/11406933645"
+  },
+  {
+    "id": "osm-node-278887458",
+    "name": "Magar Petrol Pump",
+    "brand": "BPCL",
+    "lat": 18.515253,
+    "lng": 73.933013,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/278887458"
+  },
+  {
+    "id": "osm-way-1119644244",
+    "name": "Mauli Petrol Pump",
+    "brand": "BPCL",
+    "lat": 18.555359,
+    "lng": 73.799987,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1119644244"
+  },
+  {
+    "id": "osm-node-1534841979",
+    "name": "Nuserawan Petrol Pump",
+    "brand": "BPCL",
+    "lat": 18.468635,
+    "lng": 73.858049,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/1534841979"
+  },
+  {
+    "id": "osm-node-283204710",
+    "name": "Roshini Petrol Pump",
+    "brand": "BPCL",
+    "lat": 18.539254,
+    "lng": 73.885693,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/283204710"
+  },
+  {
+    "id": "osm-node-10725055240",
+    "name": "Sathe Petroleum",
+    "brand": "BPCL",
+    "lat": 18.597587,
+    "lng": 73.913439,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/10725055240"
+  },
+  {
+    "id": "osm-way-962586655",
+    "name": "Sathe Petroleum Pump",
+    "brand": "BPCL",
+    "lat": 18.577725,
+    "lng": 73.787488,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/962586655"
+  },
+  {
+    "id": "osm-way-359979168",
+    "name": "Shiddhivinayk Pump",
+    "brand": "BPCL",
+    "lat": 18.497338,
+    "lng": 73.96741,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/359979168"
+  },
+  {
+    "id": "osm-node-5100406179",
+    "name": "Amrapali Service Station",
+    "brand": "HPCL",
+    "lat": 18.469372,
+    "lng": 73.863647,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/5100406179"
+  },
+  {
+    "id": "osm-way-238842685",
+    "name": "Autolines Petrol Pump",
+    "brand": "HPCL",
+    "lat": 18.531629,
+    "lng": 73.843329,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/238842685"
+  },
+  {
+    "id": "osm-way-241110645",
+    "name": "Gayakwad Service Station",
+    "brand": "HPCL",
+    "lat": 18.557873,
+    "lng": 73.804268,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/241110645"
+  },
+  {
+    "id": "osm-node-10724957186",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.597581,
+    "lng": 73.91295,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/10724957186"
+  },
+  {
+    "id": "osm-node-11256915525",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.749096,
+    "lng": 73.873054,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/11256915525"
+  },
+  {
+    "id": "osm-node-11819900104",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.694192,
+    "lng": 73.847702,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/11819900104"
+  },
+  {
+    "id": "osm-node-11819926874",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.685039,
+    "lng": 73.84708,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/11819926874"
+  },
+  {
+    "id": "osm-node-13245420558",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.789132,
+    "lng": 73.867936,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13245420558"
+  },
+  {
+    "id": "osm-node-13594942809",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.736914,
+    "lng": 73.641852,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13594942809"
+  },
+  {
+    "id": "osm-node-1534503367",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.517035,
+    "lng": 73.841969,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/1534503367"
+  },
+  {
+    "id": "osm-node-3523531813",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.545074,
+    "lng": 73.935395,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/3523531813"
+  },
+  {
+    "id": "osm-node-5149359724",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.760685,
+    "lng": 73.859872,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/5149359724"
+  },
+  {
+    "id": "osm-node-6987289750",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.712885,
+    "lng": 73.848635,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/6987289750"
+  },
+  {
+    "id": "osm-node-6991664026",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.734955,
+    "lng": 73.968636,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/6991664026"
+  },
+  {
+    "id": "osm-node-9837876660",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.543049,
+    "lng": 73.669102,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/9837876660"
+  },
+  {
+    "id": "osm-way-108034254",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.519756,
+    "lng": 73.876097,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/108034254"
+  },
+  {
+    "id": "osm-way-1251553363",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.618071,
+    "lng": 74.025976,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1251553363"
+  },
+  {
+    "id": "osm-way-1366185308",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.563807,
+    "lng": 73.839263,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1366185308"
+  },
+  {
+    "id": "osm-way-1369516380",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.74004,
+    "lng": 73.807544,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1369516380"
+  },
+  {
+    "id": "osm-way-1531434072",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.526796,
+    "lng": 73.864661,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1531434072"
+  },
+  {
+    "id": "osm-way-253451962",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.739671,
+    "lng": 73.745338,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/253451962"
+  },
+  {
+    "id": "osm-way-262803649",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.601196,
+    "lng": 73.754348,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/262803649"
+  },
+  {
+    "id": "osm-way-262803650",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.615947,
+    "lng": 73.747798,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/262803650"
+  },
+  {
+    "id": "osm-way-262803654",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.628264,
+    "lng": 73.742393,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/262803654"
+  },
+  {
+    "id": "osm-way-282961103",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.518727,
+    "lng": 73.844945,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/282961103"
+  },
+  {
+    "id": "osm-way-359551241",
+    "name": "HP",
+    "brand": "HPCL",
+    "lat": 18.67287,
+    "lng": 73.887531,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/359551241"
+  },
+  {
+    "id": "osm-node-6554849412",
+    "name": "HP Fuel",
+    "brand": "HPCL",
+    "lat": 18.734301,
+    "lng": 73.943245,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/6554849412"
+  },
+  {
+    "id": "osm-node-7837166086",
+    "name": "HP Fuel Station",
+    "brand": "HPCL",
+    "lat": 18.611218,
+    "lng": 73.760438,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/7837166086"
+  },
+  {
+    "id": "osm-way-260467926",
+    "name": "HP Mata shitaladevi Petrol Pump",
+    "brand": "HPCL",
+    "lat": 18.582053,
+    "lng": 73.829259,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/260467926"
+  },
+  {
+    "id": "osm-node-10678061028",
+    "name": "HP Petrol Pump",
+    "brand": "HPCL",
+    "lat": 18.590308,
+    "lng": 73.889101,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/10678061028"
+  },
+  {
+    "id": "osm-node-11809104007",
+    "name": "HP Petrol Pump",
+    "brand": "HPCL",
+    "lat": 18.589959,
+    "lng": 73.955632,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/11809104007"
+  },
+  {
+    "id": "osm-node-11700219151",
+    "name": "HP Petrol Pump - Sarita Services",
+    "brand": "HPCL",
+    "lat": 18.620127,
+    "lng": 73.770209,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/11700219151"
+  },
+  {
+    "id": "osm-way-1271548533",
+    "name": "HP petrol pump",
+    "brand": "HPCL",
+    "lat": 18.455295,
+    "lng": 73.767757,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1271548533"
+  },
+  {
+    "id": "osm-node-14026294374",
+    "name": "HPCL fuel station",
+    "brand": "HPCL",
+    "lat": 18.534003,
+    "lng": 73.915096,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/14026294374"
+  },
+  {
+    "id": "osm-way-230078121",
+    "name": "HPCL fuel station",
+    "brand": "HPCL",
+    "lat": 18.509941,
+    "lng": 73.834349,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/230078121"
+  },
+  {
+    "id": "osm-way-256157771",
+    "name": "HPCL fuel station",
+    "brand": "HPCL",
+    "lat": 18.504985,
+    "lng": 73.853838,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/256157771"
+  },
+  {
+    "id": "osm-way-359527638",
+    "name": "HPCL fuel station",
+    "brand": "HPCL",
+    "lat": 18.616774,
+    "lng": 73.842642,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/359527638"
+  },
+  {
+    "id": "osm-node-10603436128",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.441993,
+    "lng": 73.812324,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/10603436128"
+  },
+  {
+    "id": "osm-node-13380495950",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.537928,
+    "lng": 73.934427,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13380495950"
+  },
+  {
+    "id": "osm-node-13639138201",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.78888,
+    "lng": 73.775515,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13639138201"
+  },
+  {
+    "id": "osm-node-13645260336",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.735659,
+    "lng": 73.962639,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13645260336"
+  },
+  {
+    "id": "osm-node-1624128500",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.593937,
+    "lng": 73.735536,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/1624128500"
+  },
+  {
+    "id": "osm-node-2502782349",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.608967,
+    "lng": 74.014932,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/2502782349"
+  },
+  {
+    "id": "osm-node-3498347004",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.654518,
+    "lng": 73.781085,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/3498347004"
+  },
+  {
+    "id": "osm-node-6926194405",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.390645,
+    "lng": 73.930307,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/6926194405"
+  },
+  {
+    "id": "osm-way-1366186829",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.542787,
+    "lng": 73.790271,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1366186829"
+  },
+  {
+    "id": "osm-way-1491084011",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.595444,
+    "lng": 73.72133,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1491084011"
+  },
+  {
+    "id": "osm-way-1505092267",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.580513,
+    "lng": 73.721984,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1505092267"
+  },
+  {
+    "id": "osm-way-1525799308",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.598627,
+    "lng": 73.729167,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1525799308"
+  },
+  {
+    "id": "osm-way-1533253966",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.552408,
+    "lng": 73.755913,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1533253966"
+  },
+  {
+    "id": "osm-way-1567096257",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.573839,
+    "lng": 73.700163,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1567096257"
+  },
+  {
+    "id": "osm-way-1569513303",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.633829,
+    "lng": 73.741677,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1569513303"
+  },
+  {
+    "id": "osm-way-1569531250",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.562498,
+    "lng": 73.701672,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1569531250"
+  },
+  {
+    "id": "osm-way-1581791297",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.50058,
+    "lng": 73.754773,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1581791297"
+  },
+  {
+    "id": "osm-way-227926161",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.536667,
+    "lng": 73.830439,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/227926161"
+  },
+  {
+    "id": "osm-way-282054949",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.53056,
+    "lng": 73.847139,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/282054949"
+  },
+  {
+    "id": "osm-way-289375522",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.501463,
+    "lng": 73.85831,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/289375522"
+  },
+  {
+    "id": "osm-way-290034468",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.508234,
+    "lng": 73.86858,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/290034468"
+  },
+  {
+    "id": "osm-way-327073024",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.51971,
+    "lng": 73.874298,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/327073024"
+  },
+  {
+    "id": "osm-way-619198982",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.624602,
+    "lng": 73.758241,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/619198982"
+  },
+  {
+    "id": "osm-way-910908493",
+    "name": "Hindustan Petroleum",
+    "brand": "HPCL",
+    "lat": 18.523552,
+    "lng": 73.917981,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/910908493"
+  },
+  {
+    "id": "osm-way-662180798",
+    "name": "Jagtap Patil Petroleum",
+    "brand": "HPCL",
+    "lat": 18.59705,
+    "lng": 73.81227,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/662180798"
+  },
+  {
+    "id": "osm-node-763515722",
+    "name": "Kekan Petrol Pump (HP)",
+    "brand": "HPCL",
+    "lat": 18.575103,
+    "lng": 73.89708,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/763515722"
+  },
+  {
+    "id": "osm-way-273640008",
+    "name": "Kothrud Petrol Circle",
+    "brand": "HPCL",
+    "lat": 18.502366,
+    "lng": 73.815151,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/273640008"
+  },
+  {
+    "id": "osm-node-518664242",
+    "name": "Mukul Petrol Pump",
+    "brand": "HPCL",
+    "lat": 18.53956,
+    "lng": 73.885683,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/518664242"
+  },
+  {
+    "id": "osm-node-2973043893",
+    "name": "Rajgad Petroleum",
+    "brand": "HPCL",
+    "lat": 18.322444,
+    "lng": 73.857087,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/2973043893"
+  },
+  {
+    "id": "osm-node-1830344236",
+    "name": "Rajmudra Petroleum",
+    "brand": "HPCL",
+    "lat": 18.612423,
+    "lng": 73.717504,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/1830344236"
+  },
+  {
+    "id": "osm-way-233735610",
+    "name": "Shinde Petrol",
+    "brand": "HPCL",
+    "lat": 18.51127,
+    "lng": 73.782301,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/233735610"
+  },
+  {
+    "id": "osm-node-13381090117",
+    "name": "petrol pump",
+    "brand": "HPCL",
+    "lat": 18.641457,
+    "lng": 73.850285,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13381090117"
+  },
+  {
+    "id": "osm-node-10799704632",
+    "name": "Petrol Stations",
+    "brand": "Hindustan Petrolium",
+    "lat": 18.577361,
+    "lng": 73.876303,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/10799704632"
+  },
+  {
+    "id": "osm-node-2345384738",
+    "name": "CNG PETROL PUMP",
+    "brand": "IOCL",
+    "lat": 18.59217,
+    "lng": 73.803749,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/2345384738"
+  },
+  {
+    "id": "osm-way-359521652",
+    "name": "Dnyanganga Petroleum",
+    "brand": "IOCL",
+    "lat": 18.663654,
+    "lng": 73.887494,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/359521652"
+  },
+  {
+    "id": "osm-node-10603556730",
+    "name": "Dudhane Petrol",
+    "brand": "IOCL",
+    "lat": 18.46866,
+    "lng": 73.785145,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/10603556730"
+  },
+  {
+    "id": "osm-way-1177766882",
+    "name": "IOCL fuel station",
+    "brand": "IOCL",
+    "lat": 18.698354,
+    "lng": 73.697005,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1177766882"
+  },
+  {
+    "id": "osm-node-11832697270",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.611504,
+    "lng": 73.798962,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/11832697270"
+  },
+  {
+    "id": "osm-node-12035806969",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.628491,
+    "lng": 73.819733,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/12035806969"
+  },
+  {
+    "id": "osm-node-13144484777",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.774449,
+    "lng": 73.869956,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13144484777"
+  },
+  {
+    "id": "osm-node-1534841981",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.501032,
+    "lng": 73.846303,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/1534841981"
+  },
+  {
+    "id": "osm-node-1684953195",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.59206,
+    "lng": 73.761106,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/1684953195"
+  },
+  {
+    "id": "osm-node-1705497109",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.492389,
+    "lng": 73.834069,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/1705497109"
+  },
+  {
+    "id": "osm-node-1829975077",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.457697,
+    "lng": 73.829066,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/1829975077"
+  },
+  {
+    "id": "osm-node-2929239716",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.501956,
+    "lng": 73.870044,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/2929239716"
+  },
+  {
+    "id": "osm-node-4230696417",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.773187,
+    "lng": 73.868187,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/4230696417"
+  },
+  {
+    "id": "osm-node-4664779091",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.718509,
+    "lng": 73.669711,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/4664779091"
+  },
+  {
+    "id": "osm-node-4678212190",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.522528,
+    "lng": 73.866657,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/4678212190"
+  },
+  {
+    "id": "osm-node-5921458579",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.739441,
+    "lng": 73.748021,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/5921458579"
+  },
+  {
+    "id": "osm-node-6992015097",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.74791,
+    "lng": 73.859532,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/6992015097"
+  },
+  {
+    "id": "osm-node-6992015123",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.759093,
+    "lng": 73.836173,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/6992015123"
+  },
+  {
+    "id": "osm-node-6992015129",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.758957,
+    "lng": 73.828632,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/6992015129"
+  },
+  {
+    "id": "osm-node-7004059244",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.740541,
+    "lng": 73.907835,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/7004059244"
+  },
+  {
+    "id": "osm-node-7004059245",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.739889,
+    "lng": 73.906977,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/7004059245"
+  },
+  {
+    "id": "osm-node-7031749414",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.658727,
+    "lng": 73.849266,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/7031749414"
+  },
+  {
+    "id": "osm-node-763515723",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.573664,
+    "lng": 73.884952,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/763515723"
+  },
+  {
+    "id": "osm-node-9837863245",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.540515,
+    "lng": 73.669844,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/9837863245"
+  },
+  {
+    "id": "osm-way-1120268979",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.526735,
+    "lng": 73.86576,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1120268979"
+  },
+  {
+    "id": "osm-way-1462545803",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.554731,
+    "lng": 73.72322,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1462545803"
+  },
+  {
+    "id": "osm-way-1484014230",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.594591,
+    "lng": 73.729424,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1484014230"
+  },
+  {
+    "id": "osm-way-1540277087",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.630575,
+    "lng": 73.743106,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1540277087"
+  },
+  {
+    "id": "osm-way-263797368",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.601934,
+    "lng": 73.826623,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/263797368"
+  },
+  {
+    "id": "osm-way-275490278",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.494181,
+    "lng": 73.835671,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/275490278"
+  },
+  {
+    "id": "osm-way-290034469",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.509093,
+    "lng": 73.855228,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/290034469"
+  },
+  {
+    "id": "osm-way-291939175",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.545962,
+    "lng": 73.888089,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/291939175"
+  },
+  {
+    "id": "osm-way-359519692",
+    "name": "Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.632734,
+    "lng": 73.799596,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/359519692"
+  },
+  {
+    "id": "osm-way-248254621",
+    "name": "Indian Oil (IOCL)",
+    "brand": "IOCL",
+    "lat": 18.471311,
+    "lng": 73.821112,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/248254621"
+  },
+  {
+    "id": "osm-node-9354791022",
+    "name": "Indian Oil Petrol CNG Pump",
+    "brand": "IOCL",
+    "lat": 18.569502,
+    "lng": 73.817207,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/9354791022"
+  },
+  {
+    "id": "osm-node-10719666344",
+    "name": "Indian Oil Petrol Pump",
+    "brand": "IOCL",
+    "lat": 18.591205,
+    "lng": 73.748819,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/10719666344"
+  },
+  {
+    "id": "osm-node-11812030007",
+    "name": "Indian Oil Petrol Pump",
+    "brand": "IOCL",
+    "lat": 18.580337,
+    "lng": 73.975254,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/11812030007"
+  },
+  {
+    "id": "osm-node-11862093825",
+    "name": "Indian Oil Petrol Pump",
+    "brand": "IOCL",
+    "lat": 18.56522,
+    "lng": 73.944362,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/11862093825"
+  },
+  {
+    "id": "osm-node-12049125596",
+    "name": "Indian Oil Petrol Pump",
+    "brand": "IOCL",
+    "lat": 18.620299,
+    "lng": 73.811378,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/12049125596"
+  },
+  {
+    "id": "osm-node-5784328171",
+    "name": "Indian Oil Petrol Pump",
+    "brand": "IOCL",
+    "lat": 18.591199,
+    "lng": 73.748904,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/5784328171"
+  },
+  {
+    "id": "osm-way-1251553364",
+    "name": "Indian Oil Petrol Pump",
+    "brand": "IOCL",
+    "lat": 18.624352,
+    "lng": 74.031235,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1251553364"
+  },
+  {
+    "id": "osm-way-359745704",
+    "name": "Indian Oil Petrol Pump",
+    "brand": "IOCL",
+    "lat": 18.580351,
+    "lng": 73.97523,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/359745704"
+  },
+  {
+    "id": "osm-way-1344760159",
+    "name": "Indian Oil Pump (CNG Available)",
+    "brand": "IOCL",
+    "lat": 18.457775,
+    "lng": 73.829162,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1344760159"
+  },
+  {
+    "id": "osm-node-13380453522",
+    "name": "Indian oil",
+    "brand": "IOCL",
+    "lat": 18.637442,
+    "lng": 73.849513,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13380453522"
+  },
+  {
+    "id": "osm-node-1849550673",
+    "name": "Sambhaji chowk Indian Oil",
+    "brand": "IOCL",
+    "lat": 18.647249,
+    "lng": 73.770139,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/1849550673"
+  },
+  {
+    "id": "osm-way-359914776",
+    "name": "Shri Seva Petrol Pump",
+    "brand": "IOCL",
+    "lat": 18.537233,
+    "lng": 73.835329,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/359914776"
+  },
+  {
+    "id": "osm-way-230078117",
+    "name": "Sure Petroleum",
+    "brand": "IOCL",
+    "lat": 18.509836,
+    "lng": 73.833072,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/230078117"
+  },
+  {
+    "id": "osm-node-10660664531",
+    "name": "CNG Pump",
+    "brand": "Independent",
+    "lat": 18.646833,
+    "lng": 73.742276,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/10660664531"
+  },
+  {
+    "id": "osm-node-1280209016",
+    "name": "Dev Krupa Petrol Pump",
+    "brand": "Independent",
+    "lat": 18.667841,
+    "lng": 73.890568,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/1280209016"
+  },
+  {
+    "id": "osm-node-11922645612",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.60918,
+    "lng": 73.782216,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/11922645612"
+  },
+  {
+    "id": "osm-node-1214683436",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.506784,
+    "lng": 73.885536,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/1214683436"
+  },
+  {
+    "id": "osm-node-1223057795",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.469065,
+    "lng": 73.888734,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/1223057795"
+  },
+  {
+    "id": "osm-node-1223950732",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.525712,
+    "lng": 73.876906,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/1223950732"
+  },
+  {
+    "id": "osm-node-13180319810",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.722237,
+    "lng": 73.852475,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13180319810"
+  },
+  {
+    "id": "osm-node-1709944514",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.463841,
+    "lng": 73.858418,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/1709944514"
+  },
+  {
+    "id": "osm-node-2345384739",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.600544,
+    "lng": 73.802896,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/2345384739"
+  },
+  {
+    "id": "osm-node-4306139891",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.511172,
+    "lng": 73.696728,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/4306139891"
+  },
+  {
+    "id": "osm-node-513129409",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.506784,
+    "lng": 73.897958,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/513129409"
+  },
+  {
+    "id": "osm-node-5302827824",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.469109,
+    "lng": 73.888914,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/5302827824"
+  },
+  {
+    "id": "osm-node-6502792485",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.507778,
+    "lng": 73.80473,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/6502792485"
+  },
+  {
+    "id": "osm-node-6743671987",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.482183,
+    "lng": 73.803205,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/6743671987"
+  },
+  {
+    "id": "osm-node-763515724",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.575281,
+    "lng": 73.876509,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/763515724"
+  },
+  {
+    "id": "osm-node-9817082433",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.482512,
+    "lng": 73.662753,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/9817082433"
+  },
+  {
+    "id": "osm-node-9950727513",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.612758,
+    "lng": 73.766008,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/9950727513"
+  },
+  {
+    "id": "osm-way-1274575591",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.595787,
+    "lng": 74.019338,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1274575591"
+  },
+  {
+    "id": "osm-way-1285830722",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.598884,
+    "lng": 74.005134,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1285830722"
+  },
+  {
+    "id": "osm-way-128966860",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.65943,
+    "lng": 73.796623,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/128966860"
+  },
+  {
+    "id": "osm-way-1299088068",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.451245,
+    "lng": 73.846502,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1299088068"
+  },
+  {
+    "id": "osm-way-1299088069",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.45106,
+    "lng": 73.846583,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1299088069"
+  },
+  {
+    "id": "osm-way-1333193490",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.578721,
+    "lng": 73.81511,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1333193490"
+  },
+  {
+    "id": "osm-way-1489090630",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.599077,
+    "lng": 74.005091,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1489090630"
+  },
+  {
+    "id": "osm-way-1489090632",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.598621,
+    "lng": 74.006382,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1489090632"
+  },
+  {
+    "id": "osm-way-1489090633",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.598402,
+    "lng": 74.006369,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1489090633"
+  },
+  {
+    "id": "osm-way-161871942",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.488404,
+    "lng": 73.857183,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/161871942"
+  },
+  {
+    "id": "osm-way-253451963",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.749202,
+    "lng": 73.791931,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/253451963"
+  },
+  {
+    "id": "osm-way-279403663",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.508803,
+    "lng": 73.811118,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/279403663"
+  },
+  {
+    "id": "osm-way-292054202",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.522686,
+    "lng": 73.90663,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/292054202"
+  },
+  {
+    "id": "osm-way-450071180",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.490764,
+    "lng": 74.013365,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/450071180"
+  },
+  {
+    "id": "osm-way-740886000",
+    "name": "Fuel station",
+    "brand": "Independent",
+    "lat": 18.353278,
+    "lng": 74.028198,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/740886000"
+  },
+  {
+    "id": "osm-node-13634611483",
+    "name": "Ghanwat Petroleum",
+    "brand": "Independent",
+    "lat": 18.788369,
+    "lng": 73.755518,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13634611483"
+  },
+  {
+    "id": "osm-way-984647390",
+    "name": "Hindustan Petrolium",
+    "brand": "Independent",
+    "lat": 18.712766,
+    "lng": 73.797338,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/984647390"
+  },
+  {
+    "id": "osm-way-359526007",
+    "name": "Kaspte Bharat Gas Agency",
+    "brand": "Independent",
+    "lat": 18.591657,
+    "lng": 73.755952,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/359526007"
+  },
+  {
+    "id": "osm-node-13629467266",
+    "name": "Khandge Petrol Pump",
+    "brand": "Independent",
+    "lat": 18.724166,
+    "lng": 73.681724,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13629467266"
+  },
+  {
+    "id": "osm-node-13380364653",
+    "name": "Khandge petrol pump",
+    "brand": "Independent",
+    "lat": 18.724078,
+    "lng": 73.681661,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13380364653"
+  },
+  {
+    "id": "osm-node-11830258530",
+    "name": "MNGL",
+    "brand": "Independent",
+    "lat": 18.507105,
+    "lng": 73.80257,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/11830258530"
+  },
+  {
+    "id": "osm-node-14026295667",
+    "name": "MNGL",
+    "brand": "Independent",
+    "lat": 18.533266,
+    "lng": 73.914873,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/14026295667"
+  },
+  {
+    "id": "osm-way-1431923817",
+    "name": "MNGL",
+    "brand": "Independent",
+    "lat": 18.754728,
+    "lng": 73.854807,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1431923817"
+  },
+  {
+    "id": "osm-node-13638581250",
+    "name": "Nakhate Petrol Pump",
+    "brand": "Independent",
+    "lat": 18.604541,
+    "lng": 73.788664,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13638581250"
+  },
+  {
+    "id": "osm-node-13371336963",
+    "name": "New auto corner",
+    "brand": "Independent",
+    "lat": 18.698153,
+    "lng": 73.697181,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13371336963"
+  },
+  {
+    "id": "osm-node-13644326122",
+    "name": "Petrol Pump",
+    "brand": "Independent",
+    "lat": 18.529108,
+    "lng": 73.863048,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13644326122"
+  },
+  {
+    "id": "osm-node-13648917399",
+    "name": "Petrol Pump",
+    "brand": "Independent",
+    "lat": 18.486527,
+    "lng": 73.898674,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13648917399"
+  },
+  {
+    "id": "osm-way-221923913",
+    "name": "Petrol Pump Saswad Road",
+    "brand": "Independent",
+    "lat": 18.487441,
+    "lng": 73.952488,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/221923913"
+  },
+  {
+    "id": "osm-node-13640132352",
+    "name": "Petrol Pump,Somatne",
+    "brand": "Independent",
+    "lat": 18.707145,
+    "lng": 73.682835,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13640132352"
+  },
+  {
+    "id": "osm-node-7837166116",
+    "name": "Rahul Auto Service",
+    "brand": "Independent",
+    "lat": 18.610639,
+    "lng": 73.760294,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/7837166116"
+  },
+  {
+    "id": "osm-node-13619838571",
+    "name": "Sheetal Petrol Pump",
+    "brand": "Independent",
+    "lat": 18.469078,
+    "lng": 73.888586,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13619838571"
+  },
+  {
+    "id": "osm-node-6987221286",
+    "name": "Reliance Petrolium",
+    "brand": "Jio-bp",
+    "lat": 18.739552,
+    "lng": 73.858185,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/6987221286"
+  },
+  {
+    "id": "osm-way-652015869",
+    "name": "LMD CNG",
+    "brand": "MNGL",
+    "lat": 18.511266,
+    "lng": 73.77095,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/652015869"
+  },
+  {
+    "id": "osm-way-616291149",
+    "name": "MNGL",
+    "brand": "MNGL",
+    "lat": 18.663307,
+    "lng": 73.789476,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/616291149"
+  },
+  {
+    "id": "osm-node-7004059243",
+    "name": "Essar",
+    "brand": "Nayara",
+    "lat": 18.742854,
+    "lng": 73.89557,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/7004059243"
+  },
+  {
+    "id": "osm-node-8937735777",
+    "name": "Essar",
+    "brand": "Nayara",
+    "lat": 18.621409,
+    "lng": 73.838501,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/8937735777"
+  },
+  {
+    "id": "osm-way-984643011",
+    "name": "Nayara",
+    "brand": "Nayara",
+    "lat": 18.755791,
+    "lng": 73.836305,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/984643011"
+  },
+  {
+    "id": "osm-node-10172907606",
+    "name": "Petrom",
+    "brand": "Petrom",
+    "lat": 18.353274,
+    "lng": 74.028226,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/10172907606"
+  },
+  {
+    "id": "osm-node-10745044185",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.585882,
+    "lng": 73.781717,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/10745044185"
+  },
+  {
+    "id": "osm-node-13616206127",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.53095,
+    "lng": 73.854049,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13616206127"
+  },
+  {
+    "id": "osm-node-13624423289",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.531054,
+    "lng": 73.85204,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13624423289"
+  },
+  {
+    "id": "osm-node-13645646232",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.529361,
+    "lng": 73.862354,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13645646232"
+  },
+  {
+    "id": "osm-node-13649490370",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.598662,
+    "lng": 74.006376,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13649490370"
+  },
+  {
+    "id": "osm-node-2502782348",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.598882,
+    "lng": 74.005116,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/2502782348"
+  },
+  {
+    "id": "osm-node-3522891765",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.532003,
+    "lng": 73.932805,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/3522891765"
+  },
+  {
+    "id": "osm-node-7003977285",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.488053,
+    "lng": 73.795528,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/7003977285"
+  },
+  {
+    "id": "osm-way-1221529117",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.457137,
+    "lng": 73.805549,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1221529117"
+  },
+  {
+    "id": "osm-way-1452847191",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.656361,
+    "lng": 73.7326,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1452847191"
+  },
+  {
+    "id": "osm-way-1491084000",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.586983,
+    "lng": 73.701358,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1491084000"
+  },
+  {
+    "id": "osm-way-1533253964",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.551623,
+    "lng": 73.76096,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1533253964"
+  },
+  {
+    "id": "osm-way-250324214",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.500564,
+    "lng": 73.726505,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/250324214"
+  },
+  {
+    "id": "osm-way-262803655",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.613551,
+    "lng": 73.748671,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/262803655"
+  },
+  {
+    "id": "osm-way-263797374",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.613008,
+    "lng": 73.817637,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/263797374"
+  },
+  {
+    "id": "osm-way-293714117",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.310336,
+    "lng": 73.867527,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/293714117"
+  },
+  {
+    "id": "osm-way-359551995",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.59055,
+    "lng": 73.741133,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/359551995"
+  },
+  {
+    "id": "osm-way-359776369",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.558677,
+    "lng": 73.938562,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/359776369"
+  },
+  {
+    "id": "osm-way-640467751",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.694782,
+    "lng": 73.847036,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/640467751"
+  },
+  {
+    "id": "osm-way-640467919",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.697376,
+    "lng": 73.701211,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/640467919"
+  },
+  {
+    "id": "osm-way-662180799",
+    "name": "Shell",
+    "brand": "Shell",
+    "lat": 18.612137,
+    "lng": 73.817315,
+    "available_blends": [
+      "E20",
+      "XP95"
+    ],
+    "primary_blend": "XP95",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/662180799"
+  },
+  {
+    "id": "osm-way-1299088048",
+    "name": "Shell Express",
+    "brand": "Shell",
+    "lat": 18.45115,
+    "lng": 73.846534,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1299088048"
+  },
+  {
+    "id": "osm-node-13629426866",
+    "name": "Shell Petrol Pump",
+    "brand": "Shell",
+    "lat": 18.501459,
+    "lng": 73.95268,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/13629426866"
+  },
+  {
+    "id": "osm-way-1030698235",
+    "name": "Shell Petrol station",
+    "brand": "Shell",
+    "lat": 18.526697,
+    "lng": 73.829566,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1030698235"
+  },
+  {
+    "id": "osm-node-10091349942",
+    "name": "Shell Petroleum",
+    "brand": "Shell",
+    "lat": 18.500525,
+    "lng": 73.726498,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/node/10091349942"
+  },
+  {
+    "id": "osm-way-1360551446",
+    "name": "shinde petrolpump",
+    "brand": "hindustan peroleum corporation limited",
+    "lat": 18.667996,
+    "lng": 73.727853,
+    "available_blends": [
+      "E20"
+    ],
+    "primary_blend": "E20",
+    "price_per_litre": 104.0,
+    "price_source": "estimate",
+    "last_verified": "Not verified yet",
+    "verified_reports_count": 0,
+    "blends_verified": false,
+    "blends_assumed": true,
+    "source": "OpenStreetMap",
+    "osm_url": "https://www.openstreetmap.org/way/1360551446"
+  }
+]

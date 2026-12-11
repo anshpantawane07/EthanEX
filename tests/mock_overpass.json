@@ -1,0 +1,8 @@
+{"elements":[
+ {"type":"node","id":1,"lat":18.5308,"lon":73.8475,"tags":{"amenity":"fuel","name":"Indian Oil Shivajinagar","brand":"Indian Oil","fuel:e20":"yes","fuel:e10":"yes","fuel:octane_95":"yes"}},
+ {"type":"way","id":2,"center":{"lat":18.5167,"lon":73.8412},"tags":{"amenity":"fuel","operator":"Bharat Petroleum Corporation Ltd","name":"Deccan Pump"}},
+ {"type":"node","id":3,"lat":18.50,"lon":73.80,"tags":{"amenity":"fuel","name":"City CNG","fuel:cng":"yes"}},
+ {"type":"node","id":4,"lat":18.55,"lon":73.90,"tags":{"amenity":"fuel"}},
+ {"type":"node","id":5,"lat":18.5308,"lon":73.8475,"tags":{"amenity":"fuel","brand":"Indian Oil"}},
+ {"type":"node","id":6,"lat":18.52,"lon":73.86,"tags":{"amenity":"fuel","name":"HP Petrol Pump Camp"}}
+]}
