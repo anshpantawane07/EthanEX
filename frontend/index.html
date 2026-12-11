@@ -457,7 +457,7 @@
           </div>
         </div>
 
-        <p style="color:var(--muted);font-size:12px;margin:18px 0 0">Data is for demonstration, not for real fuelling decisions. <span id="srcNote"></span></p>
+        <p style="color:var(--muted);font-size:12px;margin:18px 0 0">Data is for demonstration, not for real fuelling decisions. <span id="srcNote"></span><br>Your vehicle, blend, filter and price are remembered in this browser only. <a href="#" id="clearPrefs" style="color:var(--teal2);text-decoration:underline">Clear saved data</a></p>
       </div>
     </section>
   </div>
@@ -584,6 +584,13 @@ const api = {
 const debounce=(fn,ms=250)=>{let t;return(...a)=>{clearTimeout(t);t=setTimeout(()=>fn(...a),ms)}};
 
 /* ---------- 4. STATE + HELPERS ---------- */
+/* Saved preferences (browser localStorage, free, stays on this device, never sent to the server) */
+const PREF_KEY="ethanex_prefs";
+const prefs={
+  get(){ try{ return JSON.parse(localStorage.getItem(PREF_KEY)||"{}"); }catch(e){ return {}; } },
+  set(k,v){ try{ const p=prefs.get(); p[k]=v; localStorage.setItem(PREF_KEY,JSON.stringify(p)); }catch(e){} },
+  clear(){ try{ localStorage.removeItem(PREF_KEY); }catch(e){} }
+};
 const S = { stations:[], vehicles:[], filter:"ALL", vehicle:null, target:20, compat:null, me:null };
 const $ = (id)=>document.getElementById(id);
 const esc = (s)=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -705,7 +712,7 @@ map.on("zoomend",()=>{ if(pinMode()!==lastMode){ lastMode=pinMode(); Object.valu
 
 // filter pills
 document.querySelectorAll(".pill").forEach(b=>b.onclick=()=>{
-  S.filter=b.dataset.f;
+  S.filter=b.dataset.f; prefs.set('filter',S.filter);
   document.querySelectorAll(".pill").forEach(x=>x.setAttribute("aria-pressed",x===b));
   renderMap();
 });
@@ -771,14 +778,14 @@ document.querySelectorAll("#typeSeg button").forEach(b=>b.onclick=()=>{
   document.querySelectorAll("#typeSeg button").forEach(x=>x.setAttribute("aria-pressed",x===b)); renderVList(); $("vsearch").focus(); });
 document.addEventListener("mousedown",(e)=>{ if(!$("combo").contains(e.target)) closeCombo(); });
 function selectVehicle(id){
-  S.vehicle=S.vehicles.find(v=>v.id===id);
+  S.vehicle=S.vehicles.find(v=>v.id===id); prefs.set('vehicle',id);
   $("comboIcon").innerHTML=ic(S.vehicle.type==="Two-Wheeler"?"bike":"car",18);
   $("comboLabel").innerHTML=`${esc(S.vehicle.name)} <span style="color:var(--muted);font-size:13px">· ${esc(S.vehicle.years||S.vehicle.year)}</span>`;
   $("mile").value=S.vehicle.base_mileage_kmpl; updateCost();
   checkCompat();
 }
 document.querySelectorAll("#blendSeg button").forEach(b=>b.onclick=()=>{
-  S.target=+b.dataset.b;
+  S.target=+b.dataset.b; prefs.set('target',S.target);
   document.querySelectorAll("#blendSeg button").forEach(x=>x.setAttribute("aria-pressed",x===b));
   checkCompat();
 });
@@ -912,6 +919,7 @@ $("drawerClose").onclick=()=>$("drawer").classList.remove("open");
 
 /* ---------- 10. TABS, SHEET, INIT ---------- */
 function showTab(t){
+  prefs.set('tab',t);
   document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));
   ["vehicle","cost","tank"].forEach(k=>$("t-"+k).hidden = k!==t);
   if(t==="tank") updateTank();
@@ -920,13 +928,22 @@ function showTab(t){
 document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>showTab(b.dataset.t));
 $("sheetHandle").onclick=()=>$("panel").classList.toggle("min");
 $("collapseBtn").onclick=()=>$("panel").classList.toggle("min");
+$("clearPrefs").onclick=(e)=>{ e.preventDefault(); prefs.clear(); try{ localStorage.removeItem("ethanex_client"); }catch(_){} location.reload(); };
 hydrateIcons();
 
 (async function init(){
   $("vlist").innerHTML=Array(4).fill('<div class="skel" style="margin:14px 8px"></div>').join("");
   $("pumpList").innerHTML=Array(4).fill('<div class="skel" style="margin:14px 8px"></div>').join("");
   [S.stations,S.vehicles]=await Promise.all([api.stations(),api.vehicles()]);
+  // restore what the visitor chose last time
+  const p=prefs.get();
+  if(p.price) $("price").value=p.price;
+  $("price").addEventListener("change",()=>prefs.set("price",$("price").value));
+  if(p.target){ const tb=document.querySelector(`#blendSeg button[data-b="${p.target}"]`); if(tb) tb.click(); }
+  if(p.vehicle && S.vehicles.some(v=>v.id===p.vehicle)) selectVehicle(p.vehicle);
   renderMap(); checkCompat(); updateCost(); updateTank();
+  if(p.filter && p.filter!=="ALL"){ const fb=document.querySelector(`.pill[data-f="${p.filter}"]`); if(fb && !fb.hidden && fb.style.display!=="none") fb.click(); }
+  if(p.tab && ["vehicle","cost","tank"].includes(p.tab)) showTab(p.tab);
   if(S.stations.some(s=>s.source==="OpenStreetMap")){ $("dataChipText").textContent="Pune · OpenStreetMap pumps"; $("dataChip").title="Pump locations from OpenStreetMap. Blends and prices are unverified unless marked."; }
   if(S.stations.some(s=>s.source==="OpenStreetMap")) $("srcNote").textContent="Pump locations © OpenStreetMap contributors. Blends and prices are unverified unless marked.";
   if(innerWidth>1100) $("drawer").classList.add("open");
