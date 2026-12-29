@@ -54,18 +54,19 @@ def test_confidence_priors():
 
 def test_confidence_fresh_report_new_blend():
     st = _station(blends=["E20"], verified=False, assumed=True)
-    # Exact formula: prior=0.10 -> logit=-2.1972; +2.0 -> -0.1972 -> sigmoid ≈ 0.4509
+    # Exact formula (CONF_VOTE_WEIGHT=2.3): prior=0.10 -> logit=-2.1972; +2.3 -> +0.1028 -> sigmoid ≈ 0.5257 (Medium)
     c1 = S.blend_confidence(st, [_rep("E0", True, age_hours=0, client_id="u1")], now=NOW)
-    expected_1 = 1 / (1 + math.exp(-(math.log(0.10 / 0.90) + 2.0)))
+    expected_1 = 1 / (1 + math.exp(-(math.log(0.10 / 0.90) + 2.3)))
     assert abs(c1["E0"]["score"] - expected_1) < 1e-3
-    assert c1["E0"]["score"] > 0.10 and c1["E0"]["reporters"] == 1 and c1["E0"]["basis"] == "reports"
+    assert c1["E0"]["score"] >= 0.50 and c1["E0"]["label"] == "Medium"
+    assert c1["E0"]["reporters"] == 1 and c1["E0"]["basis"] == "reports"
 
-    # Two independent fresh reports push unlisted E0 well above 0.50 (High)
+    # Two independent fresh reports push unlisted E0 to High (>= 0.80)
     c2 = S.blend_confidence(st, [
         _rep("E0", True, age_hours=0, client_id="u1"),
         _rep("E0", True, age_hours=0, client_id="u2"),
     ], now=NOW)
-    assert c2["E0"]["score"] > 0.50 and c2["E0"]["label"] == "High" and c2["E0"]["reporters"] == 2
+    assert c2["E0"]["score"] >= 0.80 and c2["E0"]["label"] == "High" and c2["E0"]["reporters"] == 2
 
     # One fresh report on assumed listed E20 (0.60) pushes it above 0.80 (High)
     c_listed = S.blend_confidence(st, [_rep("E20", True, age_hours=0, client_id="u1")], now=NOW)
@@ -237,6 +238,16 @@ def test_rank_pumps_logic():
     r_drop = S.rank_pumps([very_far, near], veh, user_lat, user_lng, fill_litres=1, base_mileage=16)
     assert [x["id"] for x in r_drop["results"]] == ["near"]
     assert r_drop["pumps_skipped_unreachable"] == 1
+
+
+def test_anonymous_report_rate_limited():
+    c = TestClient(main.app)
+    sid = main.STATIONS[1]["id"]
+    r1 = c.post(f"/api/stations/{sid}/reports", json={"blend": "E10", "available": False},
+                headers={"user-agent": "spam-bot-1"})
+    r2 = c.post(f"/api/stations/{sid}/reports", json={"blend": "E10", "available": False},
+                headers={"user-agent": "spam-bot-1"})
+    assert r1.status_code == 201 and r2.status_code == 429
 
 
 def test_rank_pumps_api_status_codes():

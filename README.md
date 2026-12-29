@@ -17,7 +17,7 @@ python -m uvicorn main:app --reload --port 8000
 Open http://127.0.0.1:8000/ for the app and http://127.0.0.1:8000/docs for the API explorer.
 (On Windows, if `uvicorn` is "not recognised", `python -m uvicorn` / `py -m uvicorn` is the fix.)
 
-Run the tests: `pip install -r requirements-dev.txt` then `python -m pytest -q` from the project root (**34 tests total: 15 logic, 8 API, 11 for the new features** — all passing).
+Run the tests: `pip install -r requirements-dev.txt` then `python -m pytest -q` from the project root (**35 tests total: 15 logic, 8 API, 12 for the new features** — all passing; CI runs automatically via `.github/workflows/ci.yml`).
 Logic-only tests (no server needed): `python tests/test_services.py`.
 
 ## Project layout
@@ -99,7 +99,7 @@ Replacing it with measured data is a planned improvement.
 ### Feature A: Blend confidence score & price-outlier guard
 Attached to every station as `blend_confidence` (`{blend: {score, label, reporters, basis}}`) plus `ignored_price_reports`.
 - **Prior**: `0.90` if listed and `blends_verified=true`, `0.60` if listed and assumed, `0.10` if unlisted.
-- **Evidence fusion**: one vote per independent `client_id` per blend (newest report within 7 days; anonymous reports count separately). Weight `+2.0` (available) / `-2.0` (not available) × `0.5^(age_days / 3)`. Logit clamped to `±6`, passed through `sigmoid`. Labels: `High >= 0.80`, `Medium >= 0.50`, else `Low`.
+- **Evidence fusion**: one vote per independent `client_id` per blend (newest report within 7 days; anonymous requests without `client_id` are HMAC-fingerprinted by IP+UA for rate limiting). Weight `+2.3` (available) / `-2.3` (not available) × `0.5^(age_days / 3)`, so one fresh eyewitness report pushes an unlisted blend to `Medium` (`≈ 0.53`). Logit clamped to `±6`, passed through `sigmoid`. Labels: `High >= 0.80`, `Medium >= 0.50`, else `Low`.
 - **Price outlier check (E10/E20)**: ignores a reported price when `|0.6745 * (x - median) / max(MAD, 2)| > 3.5`, where `median` and `MAD` come from all listed station prices.
 - `client_id` is never returned in any API response (`db.list_reports(..., with_client=True)` is internal only).
 
@@ -131,7 +131,7 @@ curl -X POST http://127.0.0.1:8000/api/rank-pumps \
   -d '{"vehicle_id":"hyundai-creta-bs6p2","lat":18.5204,"lng":73.8567,"fill_litres":5,"limit":5}'
 ```
 
-**Honest limits**: single `0.33` energy-loss constant (not vehicle-specific), all listed prices are estimates (`Rs 104/L` for Pune OSM pumps so ranking is distance-dominated until real prices are reported), blends are assumed unless verified or reported, the `1.3` road factor is a planning constant (not live routing), and there is no field validation or login against sybil reports yet.
+**Honest limits**: single `0.33` energy-loss constant (not vehicle-specific; the Cost tab includes a local fill-up calibration log), all listed Pune station prices are currently `Rs 111.90/L` indicative estimates (Dec 2026) so ranking is distance-dominated until real prices are reported, blends are assumed unless verified or reported, the `1.3` road factor is a planning constant (not live routing), and Render's free-tier SQLite resets on redeploy (use Postgres via a hosted DB for persistence). Set `ETHANEX_SECRET` in production for stable HMAC anonymous rate-limiting.
 
 ## How crowd reports work
 

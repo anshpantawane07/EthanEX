@@ -33,7 +33,7 @@ BLEND_INFO = [
      "reference_price_inr": 111.90, "price_range_inr": "111.52-112.04",
      "price_note": "Indicative Pune retail rate (Goodreturns, Dec 2026); varies slightly by pump and updates daily at 6 AM.",
      "price_as_of": "2026-12-29"},
-    {"id": "XP95", "ethanol_pct": 10, "name": "XP95 / Speed",
+    {"id": "XP95", "ethanol_pct": 20, "name": "XP95 / Speed",
      "description": "Premium 95-octane petrol (IOCL's brand). IOCL has reportedly confirmed in an RTI reply that XP95 also contains 20% ethanol, so it is not an ethanol-free option.",
      "reference_price_inr": 114.50, "price_range_inr": "114-121",
      "price_note": "Approximate range (~Rs 2-9/L above regular petrol depending on outlet/revision); verify on IndianOil ONE app.",
@@ -44,7 +44,7 @@ PRICE_MIN, PRICE_MAX = 50.0, 250.0  # sanity limits for a reported Rs/L price
 
 # Confidence scoring & price outlier constants (Feature A)
 CONF_LOGIT_CLAMP = 6.0
-CONF_VOTE_WEIGHT = 2.0
+CONF_VOTE_WEIGHT = 2.3
 CONF_HALF_LIFE_DAYS = 3.0
 PRICE_OUTLIER_Z = 3.5
 PRICE_MAD_FLOOR = 2.0
@@ -221,7 +221,7 @@ def blend_confidence(station: dict, reports: list, now: Optional[datetime] = Non
 
     Each independent reporter (client_id) gets ONE vote per blend using their newest
     report within REPORT_WINDOW_DAYS (7 days). Anonymous reports (no client_id) count
-    separately. Vote weight is +2.0 (available) or -2.0 (not available) multiplied by
+    separately. Vote weight is +2.3 (available) or -2.3 (not available) multiplied by
     0.5^(age_days / 3). Final logit is clamped to [-6, +6] and passed through sigmoid.
     Labels: High >= 0.80, Medium >= 0.50, else Low.
     """
