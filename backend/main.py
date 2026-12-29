@@ -15,12 +15,14 @@ Files:  main.py (routes)  services.py (maths + rules)  db.py (SQLite reports)
         data/vehicles.json, data/stations.json (sample data)
 """
 
+import hashlib
+import hmac
 import json
 import os
 from pathlib import Path
 from typing import Literal, Optional
 
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import RedirectResponse
 from fastapi.staticfiles import StaticFiles
@@ -196,13 +198,29 @@ def get_station_reports(station_id: str, limit: int = Query(20, ge=1, le=200)):
     return db.list_reports(DB_PATH, station_id, limit)
 
 
+_HMAC_KEY = os.environ.get("ETHANEX_SECRET", os.urandom(32).hex()).encode("utf-8")
+
+
+def _effective_client_id(req_client_id: Optional[str], request: Request) -> Optional[str]:
+    """Use caller's client_id when present; fall back to HMAC(IP|UA) to rate-limit anonymous spam."""
+    if req_client_id and req_client_id.strip():
+        return req_client_id.strip()
+    host = request.client.host if request.client else ""
+    ua = request.headers.get("user-agent", "")
+    if not host and not ua:
+        return None
+    digest = hmac.new(_HMAC_KEY, f"{host}|{ua}".encode("utf-8"), hashlib.sha256).hexdigest()[:24]
+    return f"anon-{digest}"
+
+
 @app.post("/api/stations/{station_id}/reports", status_code=201)
-def post_station_report(station_id: str, req: ReportRequest):
+def post_station_report(station_id: str, req: ReportRequest, request: Request):
     """Crowd verification: 'E20 is / is not sold at this pump', optionally with the price you paid."""
     station = _find(STATIONS, station_id, "Station")
-    if db.recent_duplicate(DB_PATH, station_id, req.blend, req.client_id):
+    eff_client_id = _effective_client_id(req.client_id, request)
+    if db.recent_duplicate(DB_PATH, station_id, req.blend, eff_client_id):
         raise HTTPException(status_code=429, detail="You already reported this blend here a few minutes ago")
-    db.add_report(DB_PATH, station_id, req.blend, req.available, req.price_per_litre, req.client_id)
+    db.add_report(DB_PATH, station_id, req.blend, req.available, req.price_per_litre, eff_client_id)
     return _merged_station(station)
 
 
