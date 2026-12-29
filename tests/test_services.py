@@ -68,12 +68,19 @@ def test_haversine():
     assert 1.0 < S.haversine_km(18.5204, 73.8567, 18.5308, 73.8475) < 2.0     # Pune centre -> Shivajinagar
     assert 115 < S.haversine_km(18.5204, 73.8567, 19.0760, 72.8777) < 125      # Pune -> Mumbai ~120 km
 
+# Self-contained stations for the report tests, so they do not depend on which pumps are in stations.json
+# (the real OpenStreetMap file lists every pump as E20-only, the old 8-pump sample did not).
+def _st(blends, primary, verified="2026-10-26 18:30"):
+    return {"id": "t", "name": "Test pump", "brand": "T", "lat": 18.5, "lng": 73.8, "available_blends": list(blends),
+            "primary_blend": primary, "price_per_litre": 104.0, "price_source": "listed",
+            "last_verified": verified, "verified_reports_count": 3}
+
 def _rep(blend, avail, mins_ago, price=None):
     t = (datetime.now(timezone.utc) - timedelta(minutes=mins_ago)).replace(microsecond=0).isoformat()
     return {"blend": blend, "available": avail, "price_per_litre": price, "created_at": t}
 
 def test_reports_add_blend_and_price():
-    st = STATIONS[2]                                    # HPCL Swargate: E10 only
+    st = _st(["E10"], "E10")                            # a pump listed with E10 only
     out = S.apply_reports(st, [_rep("E20", True, 5, 104.9)])
     assert out["available_blends"] == ["E10", "E20"] and out["price_per_litre"] == 104.9
     assert out["price_source"] == "reported" and out["verified_reports_count"] == st["verified_reports_count"] + 1
@@ -86,12 +93,12 @@ def test_blend_info():
     assert S.compatibility(V["hyundai-creta-bs6p2"], 20)["alternative_note"] is None
 
 def test_reports_newest_wins_and_primary_fallback():
-    st = STATIONS[0]                                    # E10,E20,XP95 primary E20
+    st = _st(["E10", "E20", "XP95"], "E20")             # E10,E20,XP95 primary E20
     out = S.apply_reports(st, [_rep("E20", True, 60), _rep("E20", False, 5)])
     assert "E20" not in out["available_blends"] and out["primary_blend"] == "XP95"
 
 def test_old_reports_ignored():
-    st = STATIONS[2]
+    st = _st(["E10"], "E10")
     out = S.apply_reports(st, [_rep("E20", True, 60 * 24 * 8)])      # 8 days old
     assert out["available_blends"] == ["E10"]
 

@@ -19,13 +19,25 @@ BLEND_ORDER = ["E0", "E10", "E20", "XP95"]
 HIGHLIGHT_ORDER = ("E0", "XP95", "E20", "E10")   # which blend colours a pump on the map: the rarest/most useful first
 BLEND_INFO = [
     {"id": "E0", "ethanol_pct": 0, "name": "Ethanol-free (100-octane)",
-     "description": "Ethanol-free premium grades: IOCL XP100, HPCL Power100, BPCL Speed100. Reported at select pumps in select cities (Pune included for XP100). Costs more."},
+     "description": "Ethanol-free premium grades: IOCL XP100, HPCL Power100, BPCL Speed100. Reported at select pumps in select cities (Pune included for XP100). Costs more.",
+     "reference_price_inr": 167.35, "price_range_inr": "167-169",
+     "price_note": "Indicative Pune/Maharashtra 100-octane price (XP100/Speed100/Power100); select pumps only. Check pump app.",
+     "price_as_of": "2026-12-29"},
     {"id": "E10", "ethanol_pct": 10, "name": "E10 (legacy)",
-     "description": "10% ethanol, 90% petrol. The earlier standard blend; India reached 20% blending in 2025-26 and consumers cannot choose between blends at the pump (PIB FAQ, 10 Jul 2026)."},
+     "description": "10% ethanol, 90% petrol. The earlier standard blend; India reached 20% blending in 2025-26 and consumers cannot choose between blends at the pump (PIB FAQ, 10 Jul 2026).",
+     "reference_price_inr": None, "price_range_inr": None,
+     "price_note": "No longer sold at regular retail pumps (PIB FAQ, 10 Jul 2026).",
+     "price_as_of": "2026-12-29"},
     {"id": "E20", "ethanol_pct": 20, "name": "E20",
-     "description": "20% ethanol, 80% petrol. India reached 20% blending in 2025-26 and consumers cannot choose between blends at the pump (PIB FAQ, 10 Jul 2026); designed into vehicles made from April 2023."},
+     "description": "20% ethanol, 80% petrol. India reached 20% blending in 2025-26 and consumers cannot choose between blends at the pump (PIB FAQ, 10 Jul 2026); designed into vehicles made from April 2023.",
+     "reference_price_inr": 111.90, "price_range_inr": "111.52-112.04",
+     "price_note": "Indicative Pune retail rate (Goodreturns, Dec 2026); varies slightly by pump and updates daily at 6 AM.",
+     "price_as_of": "2026-12-29"},
     {"id": "XP95", "ethanol_pct": 10, "name": "XP95 / Speed",
-     "description": "Premium 95-octane petrol (IOCL's brand). IOCL has reportedly confirmed in an RTI reply that XP95 also contains 20% ethanol, so it is not an ethanol-free option."},
+     "description": "Premium 95-octane petrol (IOCL's brand). IOCL has reportedly confirmed in an RTI reply that XP95 also contains 20% ethanol, so it is not an ethanol-free option.",
+     "reference_price_inr": 114.50, "price_range_inr": "114-121",
+     "price_note": "Approximate range (~Rs 2-9/L above regular petrol depending on outlet/revision); verify on IndianOil ONE app.",
+     "price_as_of": "2026-12-29"},
 ]
 REPORT_WINDOW_DAYS = 7             # a crowd report counts for this long
 PRICE_MIN, PRICE_MAX = 50.0, 250.0  # sanity limits for a reported Rs/L price
