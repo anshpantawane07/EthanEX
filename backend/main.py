@@ -60,6 +60,7 @@ def load_json(filename: str) -> list:
 # TIP: to add a vehicle or station, edit the JSON files and restart. No code changes needed.
 VEHICLES: list = load_json("vehicles.json")
 STATIONS: list = load_json("stations.json")
+PRICE_MEDIAN, PRICE_MAD = services.price_stats(STATIONS)
 db.init_db(DB_PATH)
 
 Blend = Literal["E0", "E10", "E20", "XP95"]
@@ -92,6 +93,22 @@ class ReportRequest(BaseModel):
     client_id: Optional[str] = Field(None, max_length=64, description="Random id kept by the browser, to stop spam")
 
 
+class SafeTopupRequest(BaseModel):
+    vehicle_id: str
+    v_current: float = Field(..., description="Litres currently in the tank")
+    e_current: float = Field(..., ge=0, le=100, description="Ethanol % of current fuel")
+    tank_capacity: float = Field(..., gt=0, description="Total tank capacity in litres")
+
+
+class RankPumpsRequest(BaseModel):
+    vehicle_id: str
+    lat: float = Field(..., ge=-90, le=90)
+    lng: float = Field(..., ge=-180, le=180)
+    fill_litres: float = Field(5.0, gt=0, le=200)
+    base_mileage: Optional[float] = Field(None, gt=0, le=200)
+    limit: int = Field(10, ge=1, le=100)
+
+
 # ---------------------------------------------------------------------------
 # 4. Helpers
 # ---------------------------------------------------------------------------
@@ -105,14 +122,16 @@ def _find(items: list, item_id: str, label: str) -> dict:
 def _all_merged() -> list:
     """Every station merged with its reports, using ONE database query (important with hundreds of pumps)."""
     by_station: dict = {}
-    for r in db.list_reports(DB_PATH, None, 20000):
+    for r in db.list_reports(DB_PATH, None, 20000, with_client=True):
         by_station.setdefault(r["station_id"], []).append(r)
-    return [services.apply_reports(s, by_station.get(s["id"], [])) for s in STATIONS]
+    return [services.apply_reports(s, by_station.get(s["id"], []),
+                                   price_median=PRICE_MEDIAN, price_mad=PRICE_MAD) for s in STATIONS]
 
 
 def _merged_station(base: dict) -> dict:
     """Listed sample data + the crowd reports saved in the database."""
-    return services.apply_reports(base, db.list_reports(DB_PATH, base["id"]))
+    return services.apply_reports(base, db.list_reports(DB_PATH, base["id"], with_client=True),
+                                  price_median=PRICE_MEDIAN, price_mad=PRICE_MAD)
 
 
 # ---------------------------------------------------------------------------
@@ -218,6 +237,25 @@ def calculate_true_cost(req: TrueCostRequest):
 def calculate_dilution(req: DilutionRequest):
     try:
         return services.dilution(req.v_current, req.e_current, req.v_added, req.e_added)
+    except ValueError as err:
+        raise HTTPException(status_code=400, detail=str(err))
+
+
+@app.post("/api/safe-topup")
+def safe_topup(req: SafeTopupRequest):
+    vehicle = _find(VEHICLES, req.vehicle_id, "Vehicle")
+    try:
+        return services.safe_topup(vehicle, req.v_current, req.e_current, req.tank_capacity)
+    except ValueError as err:
+        raise HTTPException(status_code=400, detail=str(err))
+
+
+@app.post("/api/rank-pumps")
+def rank_pumps(req: RankPumpsRequest):
+    vehicle = _find(VEHICLES, req.vehicle_id, "Vehicle")
+    try:
+        return services.rank_pumps(_all_merged(), vehicle, req.lat, req.lng,
+                                   req.fill_litres, req.base_mileage, req.limit)
     except ValueError as err:
         raise HTTPException(status_code=400, detail=str(err))
 
