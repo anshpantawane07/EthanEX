@@ -1536,9 +1536,9 @@ input[type="range"]::-moz-range-thumb {
             </span></span>
           </div>
           <div id="blendSeg" class="bgrid" role="group" aria-label="Target fuel blend">
-            <button class="bcard ripple-host" type="button" data-b="0" aria-pressed="false"><b>E0</b><span>Ethanol-free</span></button>
-            <button class="bcard ripple-host" type="button" data-b="10" aria-pressed="false"><b>E10</b><span>10% ethanol</span></button>
-            <button class="bcard ripple-host" type="button" data-b="20" aria-pressed="true"><b>E20</b><span>20% ethanol</span></button>
+            <button class="bcard ripple-host" type="button" data-b="0" aria-pressed="false"><b>E0</b><span>Ethanol-free</span><em id="bp-E0" class="num" style="font-style:normal;font-size:10.5px;color:var(--e0);margin-top:2px">~₹167–169/L</em></button>
+            <button class="bcard ripple-host" type="button" data-b="10" aria-pressed="false"><b>E10</b><span>10% ethanol</span><em id="bp-E10" style="font-style:normal;font-size:10.5px;color:var(--muted);margin-top:2px">Not sold</em></button>
+            <button class="bcard ripple-host" type="button" data-b="20" aria-pressed="true"><b>E20</b><span>20% ethanol</span><em id="bp-E20" class="num" style="font-style:normal;font-size:10.5px;color:var(--e20);margin-top:2px">~₹111.90/L</em></button>
           </div>
 
           <div id="vresult" style="margin-top:18px"></div>
@@ -1578,10 +1578,17 @@ input[type="range"]::-moz-range-thumb {
               <label for="price" class="label">Pump price (Rs/L)</label>
               <div style="display:flex;align-items:center;gap:6px">
                 <span class="num" style="font-size:12px;color:var(--muted)">Rs <span id="priceOut" style="display:none">105</span></span>
-                <input id="priceNum" class="num-input num" type="number" min="50" max="250" step="0.5" value="105" aria-label="Pump price number input" />
+                <input id="priceNum" class="num-input num" type="number" min="50" max="250" step="0.5" value="111.9" aria-label="Pump price number input" />
               </div>
             </div>
-            <input id="price" type="range" min="80" max="130" step="0.01" value="105" aria-label="Pump price in rupees per litre" />
+            <input id="price" type="range" min="80" max="180" step="0.01" value="111.9" aria-label="Pump price in rupees per litre" />
+            <div style="display:flex;gap:5px;flex-wrap:wrap;margin-top:8px" id="pricePresets" aria-label="Pune indicative blend prices">
+              <button type="button" class="qchip" data-price="111.9" title="Indicative Pune E20 rate (Goodreturns, Dec 2026)">E20 · ~₹111.90</button>
+              <button type="button" class="qchip" data-price="114.5" title="Approx. XP95 range ₹114–121/L">XP95 · ~₹114–121</button>
+              <button type="button" class="qchip" data-price="167.35" title="Approx. 100-octane XP100/Speed100/Power100 (select pumps)">E0 · ~₹167–169</button>
+              <span style="font-size:10.5px;color:var(--muted);align-self:center;margin-left:2px">E10: not sold</span>
+            </div>
+            <div style="font-size:10px;color:var(--muted);margin-top:5px">Indicative Pune rates (Dec 2026); updates daily at 6 AM. Confirm at the pump.</div>
 
             <div style="display:flex;justify-content:space-between;align-items:center;margin:16px 0 8px">
               <label for="mile" class="label">Base mileage (E0, km/L)</label>
@@ -1822,13 +1829,16 @@ input[type="range"]::-moz-range-thumb {
       </div>
 
       <!-- Legend -->
-      <div id="legend">
-        <div class="label" style="margin-bottom:9px;color:var(--text);font-size:12px">Fuel blends</div>
+      <div id="legend" style="width:246px">
+        <div class="label" style="margin-bottom:9px;color:var(--text);font-size:12px;display:flex;justify-content:space-between;align-items:center">
+          <span>Fuel blends · Pune ref.</span>
+          <span style="font-size:9.5px;font-weight:500;color:var(--muted);text-transform:none">Dec 2026</span>
+        </div>
         <div style="display:grid;gap:8px">
-          <div class="lg"><span class="dot" style="background:var(--e0);color:var(--e0)"></span>E0 · Ethanol-free<span class="tipi" title="100-octane grades (XP100, Power100, Speed100): no ethanol, at select pumps, higher price." data-ic="info" data-s="14"></span></div>
-          <div class="lg"><span class="dot" style="background:var(--e10);color:var(--e10)"></span>E10 · Legacy<span class="tipi" title="E10: the earlier standard blend. No longer offered at most pumps." data-ic="info" data-s="14"></span></div>
-          <div class="lg"><span class="dot" style="background:var(--e20);color:var(--e20)"></span>E20 · Standard<span class="tipi" title="E20: 20% ethanol, now the standard petrol at Indian pumps." data-ic="info" data-s="14"></span></div>
-          <div class="lg"><span class="dot" style="background:var(--xp95);color:var(--xp95)"></span>XP95 / Speed<span class="tipi" title="XP95: premium 95-octane petrol. IOCL has reportedly confirmed it also contains 20% ethanol." data-ic="info" data-s="14"></span></div>
+          <div class="lg"><span class="dot" style="background:var(--e0);color:var(--e0)"></span>E0 · Ethanol-free<span id="lg-E0" class="num" style="margin-left:auto;font-size:11px;color:var(--e0);font-weight:600">~₹167–169</span><span class="tipi" style="margin-left:4px" title="100-octane grades (XP100, Power100, Speed100): ethanol-free, select pumps, ~₹167–169/L." data-ic="info" data-s="13"></span></div>
+          <div class="lg"><span class="dot" style="background:var(--e10);color:var(--e10)"></span>E10 · Legacy<span id="lg-E10" style="margin-left:auto;font-size:10.5px;color:var(--muted);font-weight:600">Not sold</span><span class="tipi" style="margin-left:4px" title="E10: no longer sold at regular retail pumps (PIB FAQ, 10 Jul 2026)." data-ic="info" data-s="13"></span></div>
+          <div class="lg"><span class="dot" style="background:var(--e20);color:var(--e20)"></span>E20 · Standard<span id="lg-E20" class="num" style="margin-left:auto;font-size:11px;color:var(--e20);font-weight:600">~₹111.90</span><span class="tipi" style="margin-left:4px" title="E20: 20% ethanol. Indicative Pune retail rate ~₹111.52–112.04/L (Goodreturns, Dec 2026)." data-ic="info" data-s="13"></span></div>
+          <div class="lg"><span class="dot" style="background:var(--xp95);color:var(--xp95)"></span>XP95 / Speed<span id="lg-XP95" class="num" style="margin-left:auto;font-size:11px;color:var(--xp95);font-weight:600">~₹114–121</span><span class="tipi" style="margin-left:4px" title="XP95: premium 95-octane (reportedly also 20% ethanol), approx. ₹2–9/L above regular petrol." data-ic="info" data-s="13"></span></div>
         </div>
       </div>
 
@@ -2056,6 +2066,12 @@ const post = (path, body, mock) => call(path, { method: "POST", headers: { "Cont
 const api = {
   stations: () => call("/api/stations", {}, () => MOCK_STATIONS),
   vehicles: () => call("/api/vehicles", {}, () => MOCK_VEHICLES),
+  blends: () => call("/api/blends", {}, () => [
+    { id: "E0", reference_price_inr: 167.35, price_range_inr: "167-169" },
+    { id: "E10", reference_price_inr: null, price_range_inr: null },
+    { id: "E20", reference_price_inr: 111.90, price_range_inr: "111.52-112.04" },
+    { id: "XP95", reference_price_inr: 114.50, price_range_inr: "114-121" }
+  ]),
   compat: b => post("/api/check-compatibility", b, mockCompat),
   cost: b => post("/api/calculate-true-cost", b, mockCost),
   dilution: b => post("/api/calculate-dilution", b, mockDilution),
@@ -2767,8 +2783,8 @@ document.querySelectorAll("#costSeg button").forEach(b => b.onclick = () => {
 });
 
 function syncPrice(val, save = false) {
-  const n = Math.max(50, Math.min(250, parseFloat(val) || 105));
-  $("price").value = Math.max(80, Math.min(130, n));
+  const n = Math.max(50, Math.min(250, parseFloat(val) || 111.9));
+  $("price").value = Math.max(80, Math.min(180, n));
   $("priceNum").value = Number.isInteger(n) ? n : n.toFixed(2);
   $("priceOut").textContent = n.toFixed(2).replace(/\.00$/, "");
   if (save) prefs.set("price", n);
@@ -2790,7 +2806,7 @@ $("price").addEventListener("change", () => prefs.set("price", $("priceNum").val
 $("priceNum").oninput = () => {
   const v = parseFloat($("priceNum").value);
   if (v > 0) {
-    $("price").value = Math.max(80, Math.min(130, v));
+    $("price").value = Math.max(80, Math.min(180, v));
     $("priceOut").textContent = v.toFixed(2).replace(/\.00$/, "");
     updateCostD();
   }
@@ -2911,6 +2927,10 @@ async function updateCost() {
   renderCostChart(rows);
 }
 const updateCostD = debounce(updateCost);
+document.querySelectorAll("#pricePresets button[data-price]").forEach(btn => btn.onclick = () => {
+  syncPrice(btn.dataset.price, true);
+  updateCost();
+});
 
 /* ---------- 8. TANK TAB ---------- */
 function blendColor(pct) {
@@ -3234,7 +3254,15 @@ hydrateIcons();
   $("vlist").innerHTML = Array(5).fill('<div class="skel" style="height:40px;margin:8px 6px"></div>').join("");
   $("pumpList").innerHTML = Array(5).fill('<div class="skel" style="height:82px;margin:0 0 8px"></div>').join("");
 
-  [S.stations, S.vehicles] = await Promise.all([api.stations(), api.vehicles()]);
+  let blendsInfo = [];
+  [S.stations, S.vehicles, blendsInfo] = await Promise.all([api.stations(), api.vehicles(), api.blends()]);
+  blendsInfo.forEach(b => {
+    const label = b.reference_price_inr == null ? "Not sold" : (b.price_range_inr && b.id !== "E20" ? `~₹${b.price_range_inr.replace("-", "–")}` : `~₹${b.reference_price_inr.toFixed(2)}`);
+    const lg = $("lg-" + b.id);
+    if (lg) lg.textContent = label;
+    const bp = $("bp-" + b.id);
+    if (bp) bp.textContent = b.reference_price_inr == null ? "Not sold" : `${label}/L`;
+  });
 
   // Restore saved preferences
   const p = prefs.get();

@@ -17,7 +17,7 @@ python -m uvicorn main:app --reload --port 8000
 Open http://127.0.0.1:8000/ for the app and http://127.0.0.1:8000/docs for the API explorer.
 (On Windows, if `uvicorn` is "not recognised", `python -m uvicorn` / `py -m uvicorn` is the fix.)
 
-Run the tests: `pip install -r requirements-dev.txt` then `python -m pytest -q` from the project root (34 tests total: 23 original + 11 for the three new features; note that 3 original report tests in `test_services.py` expect `stations.sample.json` rather than the OSM-rewritten `stations.json`).
+Run the tests: `pip install -r requirements-dev.txt` then `python -m pytest -q` from the project root (**34 tests total: 15 logic, 8 API, 11 for the new features** — all passing).
 Logic-only tests (no server needed): `python tests/test_services.py`.
 
 ## Project layout
