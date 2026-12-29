@@ -667,6 +667,63 @@ input[type="range"]::-moz-range-thumb {
 .ver-yes { color: var(--safe); border-color: rgba(52, 211, 153, 0.4); background: rgba(52, 211, 153, 0.1); }
 .ver-assumed { color: var(--caution); border-color: rgba(251, 191, 36, 0.36); background: rgba(251, 191, 36, 0.09); }
 
+/* Feature A: Confidence chips */
+.conf-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  border: 1px solid;
+  cursor: help;
+}
+.conf-High { color: #34D399; border-color: rgba(52, 211, 153, 0.45); background: rgba(52, 211, 153, 0.12); }
+.conf-Medium { color: #FBBF24; border-color: rgba(251, 191, 36, 0.42); background: rgba(251, 191, 36, 0.10); }
+.conf-Low { color: #8FA1BA; border-color: rgba(148, 163, 184, 0.25); background: rgba(148, 163, 184, 0.08); opacity: 0.82; }
+
+/* Feature B: Safe top-up bars */
+.tu-row { margin-top: 10px; padding: 10px 12px; border-radius: 12px; background: rgba(5, 10, 20, 0.56); border: 1px solid var(--border); }
+.tu-bar-bg { height: 9px; border-radius: 999px; background: rgba(148, 163, 184, 0.14); overflow: hidden; margin-top: 6px; }
+.tu-bar-fill { height: 100%; border-radius: 999px; transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1); }
+
+/* Feature C: Ranked best-pump rows */
+.rk-row {
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(5, 10, 20, 0.58);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 8px;
+  cursor: pointer;
+  transition: transform 0.16s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.rk-row:hover { transform: translateY(-1px); border-color: rgba(52, 211, 153, 0.5); }
+.rk-row.rk-best {
+  border-color: rgba(52, 211, 153, 0.55);
+  background: linear-gradient(140deg, rgba(16, 185, 129, 0.16), rgba(5, 10, 20, 0.72));
+  box-shadow: 0 8px 24px -10px rgba(52, 211, 153, 0.35);
+}
+.rk-num {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 700;
+  background: rgba(148, 163, 184, 0.15);
+  color: var(--text2);
+  flex: none;
+}
+.rk-best .rk-num { background: var(--accent); color: #04130D; }
+
 /* Button Ripple Effect */
 .ripple-host { position: relative; overflow: hidden; }
 .ripple-fx {
@@ -1432,7 +1489,7 @@ input[type="range"]::-moz-range-thumb {
           <b>Offline preview:</b> Could not reach the backend server, so sample data is shown. Start the FastAPI server to load all 255 Pune pumps and save crowd reports.
         </div>
         <div class="note" id="e10Note" hidden>
-          <b>E10 availability:</b> E10 is no longer offered at most pumps. The Petroleum Ministry (July 2026) says E20 is now the standard petrol at Indian pumps. E10 is kept for older records and comparison.
+          <b>E10 availability:</b> E10 is no longer offered at most pumps. India reached 20% blending in 2025-26 and consumers cannot choose between blends at the pump (PIB FAQ, 10 Jul 2026). E10 is kept for older records and comparison.
         </div>
 
         <!-- ========== VEHICLE TAB ========== -->
@@ -1485,6 +1542,29 @@ input[type="range"]::-moz-range-thumb {
           </div>
 
           <div id="vresult" style="margin-top:18px"></div>
+
+          <!-- Feature C: Best pump for me -->
+          <div id="bestPumpCard" class="card card-glow" style="margin-top:16px" hidden>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px">
+              <div>
+                <div class="eyebrow" style="color:var(--accent)">Trip-cost ranking</div>
+                <h3 class="display" style="margin:2px 0 0;font-size:17px;font-weight:700">Best pump for me</h3>
+              </div>
+              <span class="ver-pill ver-assumed">Road ×1.3</span>
+            </div>
+            <div style="display:flex;gap:8px;align-items:flex-end;margin-bottom:8px">
+              <label style="flex:1">
+                <span class="label" style="font-size:10px">Fill litres</span>
+                <input id="rkLitres" class="field num" style="height:36px;margin-top:4px" type="number" min="0.5" max="150" step="0.5" value="5" aria-label="Fill amount in litres" />
+              </label>
+              <button id="rkBtn" type="button" class="mag-btn ripple-host" style="height:36px;padding:0 14px">Rank pumps</button>
+            </div>
+            <div id="rkOriginNote" style="font-size:11px;color:var(--muted);line-height:1.4"></div>
+            <div style="font-size:11px;color:#FDE68A;margin-top:6px;line-height:1.4;padding:6px 8px;border-radius:8px;background:rgba(251,191,36,0.08);border:1px solid rgba(251,191,36,0.25)">
+              All listed prices are currently estimates (Rs 104/L), so ranking is dominated by distance until real prices are reported.
+            </div>
+            <div id="rkResults" style="margin-top:8px"></div>
+          </div>
         </div>
 
         <!-- ========== COST TAB ========== -->
@@ -1676,6 +1756,37 @@ input[type="range"]::-moz-range-thumb {
               <span style="display:inline-flex;align-items:center;gap:6px"><i id="legNewDot" style="width:9px;height:9px;border-radius:50%;background:var(--e20);display:inline-block"></i>Fuel added</span>
             </div>
           </div>
+
+          <!-- Feature B: Safe top-up calculator -->
+          <div id="safeTopupCard" class="card card-glow" style="margin-top:14px">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px">
+              <div>
+                <div class="eyebrow" style="color:var(--safe)">Inverse dilution</div>
+                <h3 class="display" style="margin:2px 0 0;font-size:17px;font-weight:700">Safe top-up calculator</h3>
+              </div>
+              <span id="tuVehBadge" class="ver-pill ver-assumed" style="display:none"></span>
+            </div>
+            <div id="tuNoVeh" style="font-size:12.5px;color:var(--text2);line-height:1.5">
+              Pick a vehicle on the <button type="button" onclick="showTab('vehicle')" style="background:none;border:none;padding:0;color:var(--accent);text-decoration:underline;font-weight:600">Vehicle</button> tab to see how many litres of E0, E10, or E20 you can safely add.
+            </div>
+            <div id="tuBody" hidden>
+              <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+                <label>
+                  <span class="label" style="font-size:9.5px">Capacity (L)</span>
+                  <input id="tuCap" class="field num" style="height:36px;margin-top:4px;padding:0 8px" type="number" min="1" max="200" step="0.5" value="12" />
+                </label>
+                <label>
+                  <span class="label" style="font-size:9.5px">In tank (L)</span>
+                  <input id="tuVc" class="field num" style="height:36px;margin-top:4px;padding:0 8px" type="number" min="0" max="200" step="0.5" value="2" />
+                </label>
+                <label>
+                  <span class="label" style="font-size:9.5px">Ethanol %</span>
+                  <input id="tuEc" class="field num" style="height:36px;margin-top:4px;padding:0 8px" type="number" min="0" max="100" step="1" value="10" />
+                </label>
+              </div>
+              <div id="tuResults" style="margin-top:8px"></div>
+            </div>
+          </div>
         </div>
 
         <!-- Footer -->
@@ -1836,7 +1947,7 @@ function mockCost({ pump_price: p, base_mileage: b, ethanol_pct: e }) {
     summary: `You pay about Rs ${Math.abs(d0).toFixed(2)} ${d0 >= 0 ? "more" : "less"} per 100 km than on E0 petrol at the same pump price.`
   };
 }
-const MOCK_OFF_NOTE = "Petroleum Ministry FAQ (10 July 2026): E20 is now the standard petrol, older E10 vehicles do not need retrofitting, some rubber parts and gaskets may need earlier replacement, and mileage may drop about 3-5%. This app stays conservative so you can check your owner's manual or service centre.";
+const MOCK_OFF_NOTE = "India reached 20% blending in 2025-26 and consumers cannot choose between blends at the pump (PIB FAQ, 10 Jul 2026). Older E10 vehicles do not need retrofitting, some rubber parts and gaskets may need earlier replacement, and mileage may drop about 3-5%. This app stays conservative so you can check your owner's manual or service centre.";
 const MOCK_ALT_NOTE = "Ethanol-free options: the 100-octane grades (IOCL XP100, HPCL Power100, BPCL Speed100) are reported at select pumps in select cities, including Pune, and cost more. E10 is no longer offered. Confirm at the pump.";
 function mockCompat({ vehicle_id, target_blend: t }) {
   const v = MOCK_VEHICLES.find(x => x.id === vehicle_id);
@@ -1856,6 +1967,67 @@ function mockCompat({ vehicle_id, target_blend: t }) {
 function mockDilution({ v_current: a, e_current: b, v_added: c, e_added: d }) {
   const t = a + c;
   return { total_volume: r2(t), resulting_ethanol_pct: r2((a * b + c * d) / t) };
+}
+function mockSafeTopup({ vehicle_id, v_current, e_current, tank_capacity }) {
+  const v = S.vehicles.find(x => x.id === vehicle_id) || MOCK_VEHICLES[0];
+  const eMax = +v.max_ethanol_pct, free = Math.max(0, tank_capacity - v_current);
+  const over = v_current > 0 && e_current > eMax;
+  const blends = {}, corrections = {};
+  [["E0", 0], ["E10", 10], ["E20", 20]].forEach(([n, ef]) => {
+    let ms = free, by = "tank space";
+    if (ef > eMax) {
+      if (over || v_current === 0) { ms = 0; by = "ethanol limit"; }
+      else {
+        const be = v_current * (eMax - e_current) / (ef - eMax);
+        if (be < free - 1e-9) { ms = Math.max(0, be); by = "ethanol limit"; }
+      }
+    }
+    const msOut = Math.floor(ms * 100 + 1e-9) / 100;
+    const eFull = free <= 0 ? (v_current > 0 ? e_current : 0) : (v_current * e_current + free * ef) / tank_capacity;
+    let corr = null;
+    if (over && ef < eMax) {
+      const need = v_current * (e_current - eMax) / (eMax - ef);
+      if (need <= free + 1e-9) { corr = Math.min(r2(free), Math.ceil(need * 100 - 1e-9) / 100); corrections[n] = corr; }
+      else corrections[n] = null;
+    }
+    blends[n] = { ethanol_pct: ef, max_safe_litres: msOut, limited_by: by, ethanol_if_filled: r2(eFull), safe_if_filled: eFull <= eMax + 1e-9, litres_to_correct: corr };
+  });
+  return {
+    vehicle_id: v.id, vehicle_name: v.name, max_ethanol_pct: eMax, v_current, e_current, tank_capacity,
+    free_space_litres: r2(free), already_over_limit: over,
+    recommended_blend: over ? (["E0", "E10"].find(b => corrections[b] != null) || "E0") : (eMax >= 20 ? "E20" : "E10"),
+    blends, litres_to_correct: over ? corrections : null
+  };
+}
+function mockRankPumps({ vehicle_id, lat, lng, fill_litres = 5, base_mileage, limit = 10 }) {
+  const v = S.vehicles.find(x => x.id === vehicle_id) || MOCK_VEHICLES[0];
+  const bm = base_mileage || v.base_mileage_kmpl, maxE = v.max_ethanol_pct;
+  let skippedUnsuit = 0, skippedUnreach = 0; const items = [];
+  const hav = (a, b, c, d) => { const R = 6371.0088, p1 = a * Math.PI / 180, p2 = c * Math.PI / 180, dp = (c - a) * Math.PI / 180, dl = (d - b) * Math.PI / 180; const x = Math.sin(dp / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); };
+  S.stations.forEach(s => {
+    const elig = s.available_blends.filter(b => BLEND_ETH[b] <= maxE);
+    if (!elig.length) { skippedUnsuit++; return; }
+    const dist = hav(lat, lng, s.lat, s.lng), detour = 2 * 1.3 * dist;
+    let best = null;
+    elig.forEach(b => {
+      const m = bm * (1 - (BLEND_ETH[b] / 100) * 0.33), u = fill_litres * m - detour;
+      if (u <= 0) return;
+      const cpk = (fill_litres * s.price_per_litre) / u;
+      if (!best || cpk < best.raw) best = { b, m, u, raw: cpk };
+    });
+    if (!best) { skippedUnreach++; return; }
+    const bc = (s.blend_confidence && s.blend_confidence[best.b]) || { score: s.blends_verified ? 0.9 : 0.6, label: s.blends_verified ? "High" : "Medium", reporters: 0, basis: s.blends_verified ? "verified" : "assumed" };
+    items.push({ raw: best.raw, dist, price: s.price_per_litre, item: { id: s.id, name: s.name, brand: s.brand, lat: s.lat, lng: s.lng, price: s.price_per_litre, price_source: s.price_source || "estimate", blend_used: best.b, actual_mileage: r2(best.m), distance_km: r2(dist), detour_km: r2(detour), useful_km: r2(best.u), effective_cost_per_km: r3(best.raw), blend_confidence: bc } });
+  });
+  items.sort((a, b) => a.raw - b.raw || a.dist - b.dist);
+  const cheapest = items.length ? items.reduce((a, b) => (b.price < a.price || (b.price === a.price && b.dist < a.dist)) ? b : a) : null;
+  return {
+    vehicle_id: v.id, vehicle_name: v.name, max_ethanol_pct: maxE, fill_litres, base_mileage: bm, road_factor: 1.3,
+    pumps_considered: S.stations.length, pumps_skipped_unsuitable: skippedUnsuit, pumps_skipped_unreachable: skippedUnreach,
+    best_id: items[0]?.item.id || null, cheapest_sticker_id: cheapest?.item.id || null,
+    saving_vs_cheapest_sticker_per_100km: (items[0] && cheapest) ? r2(Math.max(0, (cheapest.raw - items[0].raw) * 100)) : 0,
+    results: items.slice(0, limit).map(x => x.item)
+  };
 }
 
 /* ---------- 3. API ---------- */
@@ -1887,6 +2059,8 @@ const api = {
   compat: b => post("/api/check-compatibility", b, mockCompat),
   cost: b => post("/api/calculate-true-cost", b, mockCost),
   dilution: b => post("/api/calculate-dilution", b, mockDilution),
+  safeTopup: b => post("/api/safe-topup", b, mockSafeTopup),
+  rankPumps: b => post("/api/rank-pumps", b, mockRankPumps),
   report: async (id, body) => {
     const res = await fetch(`${API_BASE}/api/stations/${id}/reports`, {
       method: "POST",
@@ -1960,6 +2134,19 @@ function blendVerifyMeta(s) {
   if (s.blends_assumed) return { label: "assumed", cls: "ver-assumed" };
   if (s.blends_verified === false) return { label: "assumed", cls: "ver-assumed" };
   return { label: "verified", cls: "ver-yes" };
+}
+function confChip(s, blend) {
+  const bc = s.blend_confidence && s.blend_confidence[blend];
+  if (!bc) return "";
+  const pct = Math.round((bc.score || 0) * 100);
+  const tip = `${blend} confidence: ${bc.label} (${pct}%) · basis: ${bc.basis} · ${bc.reporters} reporter${bc.reporters === 1 ? "" : "s"}`;
+  return `<span class="conf-chip conf-${esc(bc.label)}" title="${esc(tip)}">${esc(bc.label)}</span>`;
+}
+function confChipObj(bc, blend) {
+  if (!bc) return "";
+  const pct = Math.round((bc.score || 0) * 100);
+  const tip = `${blend} confidence: ${bc.label} (${pct}%) · basis: ${bc.basis} · ${bc.reporters} reporter${bc.reporters === 1 ? "" : "s"}`;
+  return `<span class="conf-chip conf-${esc(bc.label)}" title="${esc(tip)}">${esc(bc.label)}</span>`;
 }
 
 /* ---------- Splash Intro ---------- */
@@ -2067,7 +2254,7 @@ function popupHtml(s) {
   const vm = blendVerifyMeta(s);
   const col = v.fresh ? "var(--safe)" : "var(--caution)";
   const blendChips = s.available_blends.map(b =>
-    `<span class="blend b-${b}">${b}</span> <span class="ver-pill ${vm.cls}">${vm.label}</span>`
+    `<span style="display:inline-flex;align-items:center;gap:3px"><span class="blend b-${b}">${b}</span>${confChip(s, b) || `<span class="ver-pill ${vm.cls}">${vm.label}</span>`}</span>`
   ).join(" ");
   return `
     <div style="height:4px;margin:-14px -16px 12px;border-radius:18px 18px 0 0;background:${COLORS[s.primary_blend]}"></div>
@@ -2078,7 +2265,8 @@ function popupHtml(s) {
       <span>Rs ${s.price_per_litre.toFixed(2)}<span style="font-size:12px;color:var(--muted);font-weight:500"> /L</span></span>
       ${s.price_source === "estimate" ? '<span class="ver-pill ver-assumed" style="font-size:9.5px">estimate</span>' : s.price_source === "reported" ? '<span class="ver-pill ver-yes" style="font-size:9.5px">reported</span>' : ""}
     </div>
-    ${s.blends_assumed ? '<div style="font-size:11.5px;color:#FDE68A;margin-top:6px;line-height:1.4">E20 assumed as the standard petrol per the Petroleum Ministry (July 2026), not verified at this pump.</div>' : (s.blends_verified === false ? '<div style="font-size:11.5px;color:#FDE68A;margin-top:6px">Fuel blends not verified yet. Help verify below.</div>' : "")}
+    ${s.blends_assumed ? '<div style="font-size:11.5px;color:#FDE68A;margin-top:6px;line-height:1.4">E20 assumed: India reached 20% blending in 2025-26 and consumers cannot choose between blends at the pump (PIB FAQ, 10 Jul 2026). Not verified at this pump.</div>' : (s.blends_verified === false ? '<div style="font-size:11.5px;color:#FDE68A;margin-top:6px">Fuel blends not verified yet. Help verify below.</div>' : "")}
+    ${s.ignored_price_reports > 0 ? `<div style="font-size:11px;color:var(--muted);margin-top:4px">${s.ignored_price_reports} outlier price report${s.ignored_price_reports === 1 ? "" : "s"} ignored.</div>` : ""}
     <div style="margin:8px 0;font-size:11.5px;color:var(--text2)">
       <span style="color:${col}">● ${s.last_verified === "Not verified yet" ? "Not verified yet" : "Last verified " + esc(v.text)}</span> · <span class="num">${s.verified_reports_count}</span> report${s.verified_reports_count === 1 ? "" : "s"}
     </div>
@@ -2345,7 +2533,11 @@ function selectVehicle(id) {
   $("clearVehWrap").style.display = "block";
   $("mile").value = S.vehicle.base_mileage_kmpl;
   $("mileNum").value = S.vehicle.base_mileage_kmpl;
+  $("bestPumpCard").hidden = false;
+  $("rkResults").innerHTML = "";
+  updateRkOriginNote();
   updateCost();
+  updateSafeTopup();
   checkCompat();
 }
 
@@ -2356,6 +2548,9 @@ function clearVehicle() {
   $("comboIcon").innerHTML = ic("search", 18);
   $("comboLabel").textContent = "Select your vehicle";
   $("clearVehWrap").style.display = "none";
+  $("bestPumpCard").hidden = true;
+  $("rkResults").innerHTML = "";
+  updateSafeTopup();
   renderMap();
   checkCompat();
   toast("Vehicle cleared — showing all pumps.", "ok");
@@ -2494,6 +2689,74 @@ async function checkCompat() {
   });
   if (r.status === "SAFE") spawnSparkles($("statusCardEl"));
 }
+
+/* ---------- Feature C: Best pump for me (trip-cost ranking) ---------- */
+function updateRkOriginNote() {
+  const el = $("rkOriginNote");
+  if (!el) return;
+  el.textContent = S.me
+    ? "Using your current location (GPS) for detour distance."
+    : "Using map centre (Pune) — tap the locate button (top right) to use your location.";
+}
+
+async function runRankPumps() {
+  if (!S.vehicle) return;
+  const fill = Math.max(0.5, parseFloat($("rkLitres").value) || 5);
+  const origin = S.me ? [S.me.getLatLng().lat, S.me.getLatLng().lng] : MAP_CENTER;
+  updateRkOriginNote();
+  $("rkResults").innerHTML = '<div class="skel" style="height:64px;margin-top:6px"></div>';
+  try {
+    const r = await api.rankPumps({
+      vehicle_id: S.vehicle.id,
+      lat: origin[0],
+      lng: origin[1],
+      fill_litres: fill,
+      base_mileage: S.vehicle.base_mileage_kmpl,
+      limit: 5
+    });
+    if (!r.results.length) {
+      $("rkResults").innerHTML = `<div class="note note-danger" style="margin:6px 0 0">
+        <b>No listed pump sells E${r.max_ethanol_pct}-or-lower fuel.</b> (${r.pumps_skipped_unsuitable} unsuitable${r.pumps_skipped_unreachable ? `, ${r.pumps_skipped_unreachable} beyond fill range` : ""})
+      </div>`;
+      return;
+    }
+    const showSaving = r.best_id && r.cheapest_sticker_id && r.best_id !== r.cheapest_sticker_id && r.saving_vs_cheapest_sticker_per_100km > 0;
+    $("rkResults").innerHTML = `
+      ${showSaving ? `<div class="note" style="margin:6px 0;border-color:rgba(52,211,153,0.4);background:rgba(52,211,153,0.1);color:#A7F3D0">
+        Saves <b class="num">Rs ${r.saving_vs_cheapest_sticker_per_100km.toFixed(2)}/100 km</b> vs the cheapest sticker-price pump after detour fuel.
+      </div>` : ""}
+      ${r.results.map((it, idx) => {
+        const isBest = it.id === r.best_id;
+        return `<button type="button" class="rk-row ${isBest ? "rk-best" : ""}" data-id="${esc(it.id)}">
+          <div style="display:flex;align-items:center;gap:8px;width:100%">
+            <span class="rk-num num">${idx + 1}</span>
+            <div style="flex:1;min-width:0">
+              <div style="font-weight:600;font-size:12.5px;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(it.name)}</div>
+              <div style="font-size:11px;color:var(--muted)" class="num">${it.distance_km.toFixed(1)} km away · ${it.detour_km.toFixed(1)} km round-trip detour</div>
+            </div>
+            <div style="text-align:right;white-space:nowrap">
+              <div class="display num" style="font-size:14px;font-weight:700;color:${isBest ? "var(--accent)" : "var(--text)"}">Rs ${it.effective_cost_per_km.toFixed(2)}<span style="font-size:10px;color:var(--muted)">/km</span></div>
+              ${isBest ? '<div style="font-size:9.5px;font-weight:700;color:var(--accent);letter-spacing:.05em">BEST TRIP COST</div>' : ""}
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-left:30px">
+            <span class="blend b-${esc(it.blend_used)}">${esc(it.blend_used)}</span>
+            ${confChipObj(it.blend_confidence, it.blend_used)}
+            <span class="num" style="font-size:10.5px;color:var(--muted)">~Rs ${it.price.toFixed(2)}/L · ${it.useful_km.toFixed(1)} useful km</span>
+          </div>
+        </button>`;
+      }).join("")}`;
+    document.querySelectorAll("#rkResults .rk-row").forEach(btn => btn.onclick = () => {
+      const m = markers[btn.dataset.id];
+      if (!m) return;
+      map.flyTo(m.getLatLng(), 15, { duration: 0.9 });
+      map.once("moveend", () => m.openPopup());
+    });
+  } catch (err) {
+    $("rkResults").innerHTML = `<div class="note note-danger" style="margin:6px 0 0">Could not rank pumps: ${esc(err.message)}</div>`;
+  }
+}
+$("rkBtn").onclick = runRankPumps;
 
 /* ---------- 7. COST TAB ---------- */
 let costBlend = 20;
@@ -2727,6 +2990,69 @@ document.querySelectorAll(".qchip").forEach(btn => btn.onclick = () => {
   if (el) { el.value = btn.dataset.val; updateTank(); }
 });
 
+/* ---------- Feature B: Safe top-up calculator ---------- */
+async function updateSafeTopup() {
+  if (!S.vehicle) {
+    $("tuNoVeh").hidden = false;
+    $("tuBody").hidden = true;
+    $("tuVehBadge").style.display = "none";
+    return;
+  }
+  $("tuNoVeh").hidden = true;
+  $("tuBody").hidden = false;
+  $("tuVehBadge").style.display = "inline-flex";
+  $("tuVehBadge").textContent = `max E${S.vehicle.max_ethanol_pct}`;
+  $("tuVehBadge").className = `ver-pill ${S.vehicle.max_ethanol_pct >= 20 ? "ver-yes" : "ver-assumed"}`;
+
+  const cap = parseFloat($("tuCap").value);
+  const vc = parseFloat($("tuVc").value);
+  const ec = parseFloat($("tuEc").value);
+  if (!(cap > 0) || isNaN(vc) || vc < 0 || vc > cap || isNaN(ec) || ec < 0 || ec > 100) {
+    $("tuResults").innerHTML = `<div class="note note-danger" style="margin:8px 0 0">Enter a volume between 0 and ${isNaN(cap) ? "capacity" : cap} L, and ethanol between 0% and 100%.</div>`;
+    return;
+  }
+  try {
+    const r = await api.safeTopup({ vehicle_id: S.vehicle.id, v_current: vc, e_current: ec, tank_capacity: cap });
+    const free = Math.max(0.01, r.free_space_litres);
+    const overHtml = r.already_over_limit
+      ? `<div class="note note-danger" style="margin:8px 0 4px">
+          <b>Tank is already above E${r.max_ethanol_pct} (${r.e_current.toFixed(1)}%).</b>
+          ${["E0", "E10"].filter(b => r.litres_to_correct && b in r.litres_to_correct).map(b => {
+            const need = r.litres_to_correct[b];
+            return need !== null
+              ? `<br>Add <b>${need.toFixed(2)} L of ${b}</b> to bring mix back to E${r.max_ethanol_pct}.`
+              : `<br>Not enough room in the tank for ${b} alone to dilute back to E${r.max_ethanol_pct}.`;
+          }).join("")}
+        </div>`
+      : "";
+    const rowsHtml = ["E0", "E10", "E20"].map(b => {
+      const info = r.blends[b];
+      const pct = r.free_space_litres > 0 ? Math.min(100, (info.max_safe_litres / free) * 100) : 0;
+      const verdictCol = info.max_safe_litres <= 0 ? "var(--incompat)" : (info.safe_if_filled ? "var(--safe)" : "var(--caution)");
+      const verdictTxt = info.max_safe_litres <= 0 ? "NOT SAFE" : (info.safe_if_filled ? "FULL SAFE" : "PARTIAL");
+      return `<div class="tu-row">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px">
+          <div style="display:flex;align-items:center;gap:6px">
+            <span class="blend b-${b}">${b}</span>
+            ${b === r.recommended_blend ? '<span class="ver-pill ver-yes">rec</span>' : ""}
+          </div>
+          <span class="num" style="font-size:12.5px;font-weight:700;color:${verdictCol}">${info.max_safe_litres.toFixed(2)} L max · ${verdictTxt}</span>
+        </div>
+        <div class="tu-bar-bg"><div class="tu-bar-fill" style="width:${pct.toFixed(1)}%;background:${verdictCol}"></div></div>
+        <div style="display:flex;justify-content:space-between;margin-top:5px;font-size:11px;color:var(--muted)">
+          <span>Limited by <b style="color:var(--text2)">${esc(info.limited_by)}</b></span>
+          <span class="num">If filled: ${info.ethanol_if_filled.toFixed(1)}%</span>
+        </div>
+      </div>`;
+    }).join("");
+    $("tuResults").innerHTML = overHtml + rowsHtml;
+  } catch (err) {
+    $("tuResults").innerHTML = `<div class="note note-danger" style="margin:8px 0 0">${esc(err.message)}</div>`;
+  }
+}
+const updateSafeTopupD = debounce(updateSafeTopup, 180);
+["tuCap", "tuVc", "tuEc"].forEach(id => $(id).oninput = updateSafeTopupD);
+
 /* ---------- 9. PUMP LIST ---------- */
 function emptyPumpIllustration(query) {
   return `<div style="text-align:center;padding:30px 18px;color:var(--muted)">
@@ -2779,8 +3105,7 @@ function renderList() {
           <div class="num" style="font-weight:700;font-size:14px;white-space:nowrap;color:var(--text)">${s.price_source === "estimate" ? "~" : ""}Rs ${s.price_per_litre.toFixed(2)}</div>
         </div>
         <div style="display:flex;flex-wrap:wrap;gap:4px;align-items:center">
-          ${s.available_blends.map(b => `<span class="blend b-${b}">${b}</span>`).join("")}
-          <span class="ver-pill ${vm.cls}">${vm.label}</span>
+          ${s.available_blends.map(b => `<span style="display:inline-flex;align-items:center;gap:3px"><span class="blend b-${b}">${b}</span>${confChip(s, b) || `<span class="ver-pill ${vm.cls}">${vm.label}</span>`}</span>`).join("")}
         </div>
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:2px">
           <span style="font-size:11px;color:${v.fresh ? "var(--safe)" : "var(--caution)"}">${esc(v.text)}</span>
@@ -2833,7 +3158,7 @@ function showTab(t) {
     el.hidden = k !== t;
     if (k === t) { el.classList.remove("tab-pane"); void el.offsetWidth; el.classList.add("tab-pane"); }
   });
-  if (t === "tank") updateTank();
+  if (t === "tank") { updateTank(); updateSafeTopup(); }
   if (t === "cost") updateCost();
   $("panelBody").scrollTop = 0;
   $("panel").classList.remove("min");
@@ -2925,6 +3250,7 @@ hydrateIcons();
   checkCompat();
   updateCost();
   updateTank();
+  updateSafeTopup();
 
   if (p.filter && p.filter !== "ALL") {
     const fb = document.querySelector(`.pill[data-f="${p.filter}"]`);
