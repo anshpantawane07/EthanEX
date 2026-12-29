@@ -17,7 +17,7 @@ python -m uvicorn main:app --reload --port 8000
 Open http://127.0.0.1:8000/ for the app and http://127.0.0.1:8000/docs for the API explorer.
 (On Windows, if `uvicorn` is "not recognised", `python -m uvicorn` / `py -m uvicorn` is the fix.)
 
-Run the tests: `pip install -r requirements-dev.txt` then `pytest -q` from the project root.
+Run the tests: `pip install -r requirements-dev.txt` then `python -m pytest -q` from the project root (34 tests total: 23 original + 11 for the three new features; note that 3 original report tests in `test_services.py` expect `stations.sample.json` rather than the OSM-rewritten `stations.json`).
 Logic-only tests (no server needed): `python tests/test_services.py`.
 
 ## Project layout
@@ -47,6 +47,8 @@ tests/                logic tests + HTTP tests
 | POST | `/api/check-compatibility` | `{vehicle_id, target_blend}` -> SAFE / CAUTION / INCOMPATIBLE |
 | POST | `/api/calculate-true-cost` | `{pump_price, base_mileage, ethanol_pct}` -> mileage, Rs/km, extra cost |
 | POST | `/api/calculate-dilution` | `{v_current, e_current, v_added, e_added}` -> resulting ethanol % |
+| POST | `/api/safe-topup` | `{vehicle_id, v_current, e_current, tank_capacity}` -> max safe litres per blend + correction |
+| POST | `/api/rank-pumps` | `{vehicle_id, lat, lng, fill_litres, base_mileage?, limit}` -> trip-cost ranked pumps |
 
 Errors: 404 unknown id, 400 impossible request (e.g. 0 litres total), 422 invalid input, 429 duplicate report.
 
@@ -71,15 +73,14 @@ verified_reports_count` (+ `price_source`, `blends_verified`, `blends_assumed`, 
 This is a **rule-based classification by model year**, not a per-model manufacturer certificate. Years and mileage are
 approximate. Electric and diesel-only vehicles are excluded. To add a vehicle, add a row to the CSV and rerun the script.
 
-**Fuel grades in 2026 (as reported; verify before quoting):** E20 is the standard petrol and E10 is no longer offered.
+**Fuel grades in 2026 (as reported; verify before quoting):** India reached 20% blending in 2025-26 and consumers cannot choose between blends at the pump (PIB FAQ, 10 Jul 2026). E10 is no longer offered.
 IOCL's XP95 premium petrol is reportedly also 20% ethanol (RTI reply). The only ethanol-free petrol is the 100-octane grades
 (IOCL XP100, HPCL Power100, BPCL Speed100), sold at select pumps in select cities including Pune. So the app treats a pump as
 suitable for an older (max E10) vehicle only if it sells an ethanol-free or E10 grade, and the map lights up only those pumps.
 The `E0` blend means "ethanol-free". The script marks a pump E0 only if OpenStreetMap tags it `fuel:octane_100=yes` or `fuel:e0=yes`;
 confirm real ones in `station_overrides.json` (`"available_blends": ["E0", "E20"]`) or through user reports.
 
-**Official position (Petroleum Ministry FAQ, 10 July 2026, as reported):** E20 is the standard petrol, E10 is not offered
-alongside it, older E10-built vehicles need no retrofit, some rubber parts and gaskets may need earlier replacement, and
+**Official position (PIB FAQ, 10 Jul 2026):** India reached 20% blending in 2025-26 and consumers cannot choose between blends at the pump (PIB FAQ, 10 Jul 2026). Older E10-built vehicles need no retrofit, some rubber parts and gaskets may need earlier replacement, and
 mileage may drop about 3-5%. The app stays conservative and shows this note next to every warning. Note that the 0.33 factor
 gives a 3.3% drop from E10 to E20, consistent with the Ministry's 3-5%.
 
@@ -92,6 +93,45 @@ gives a 3.3% drop from E10 to E20, consistent with the Ministry's 3-5%.
 
 The 0.33 factor is a worst-case approximation (about 6.6% loss on E20). Published tests report roughly 1-8%.
 Replacing it with measured data is a planned improvement.
+
+## Three new features (branch: `patent-features`)
+
+### Feature A: Blend confidence score & price-outlier guard
+Attached to every station as `blend_confidence` (`{blend: {score, label, reporters, basis}}`) plus `ignored_price_reports`.
+- **Prior**: `0.90` if listed and `blends_verified=true`, `0.60` if listed and assumed, `0.10` if unlisted.
+- **Evidence fusion**: one vote per independent `client_id` per blend (newest report within 7 days; anonymous reports count separately). Weight `+2.0` (available) / `-2.0` (not available) × `0.5^(age_days / 3)`. Logit clamped to `±6`, passed through `sigmoid`. Labels: `High >= 0.80`, `Medium >= 0.50`, else `Low`.
+- **Price outlier check (E10/E20)**: ignores a reported price when `|0.6745 * (x - median) / max(MAD, 2)| > 3.5`, where `median` and `MAD` come from all listed station prices.
+- `client_id` is never returned in any API response (`db.list_reports(..., with_client=True)` is internal only).
+
+```bash
+curl http://127.0.0.1:8000/api/stations/osm-node-1152599574
+```
+
+### Feature B: Safe top-up calculator (`POST /api/safe-topup`)
+Inverse dilution bounded by the vehicle's `max_ethanol_pct` (`E_max`) and tank free space:
+- `V2 <= V1 * (E_max - E1) / (Ef - E_max)` when `Ef > E_max` (floored to 0.01 L so `dilution()` stays `<= E_max`).
+- When already over `E_max`, `litres_to_correct = V1 * (E1 - E_max) / (E_max - Ef)` (or `null` if it does not fit).
+
+```bash
+curl -X POST http://127.0.0.1:8000/api/safe-topup \
+  -H "Content-Type: application/json" \
+  -d '{"vehicle_id":"honda-activa-bs6p1","v_current":6,"e_current":0,"tank_capacity":12}'
+```
+
+### Feature C: True trip-cost pump ranking (`POST /api/rank-pumps`)
+Ranks suitable pumps by cost per useful km after subtracting round-trip detour distance:
+- `detour_km = 2 * 1.3 * haversine_km(user, pump)`
+- `M_blend = base_mileage * (1 - (E / 100) * 0.33)`
+- `useful_km = fill_litres * M_blend - detour_km`
+- `effective_cost_per_km = fill_litres * price / useful_km`
+
+```bash
+curl -X POST http://127.0.0.1:8000/api/rank-pumps \
+  -H "Content-Type: application/json" \
+  -d '{"vehicle_id":"hyundai-creta-bs6p2","lat":18.5204,"lng":73.8567,"fill_litres":5,"limit":5}'
+```
+
+**Honest limits**: single `0.33` energy-loss constant (not vehicle-specific), all listed prices are estimates (`Rs 104/L` for Pune OSM pumps so ranking is distance-dominated until real prices are reported), blends are assumed unless verified or reported, the `1.3` road factor is a planning constant (not live routing), and there is no field validation or login against sybil reports yet.
 
 ## How crowd reports work
 
@@ -109,7 +149,7 @@ python scripts/fetch_osm_stations.py --base-price 104.8
 Downloads every petrol pump in the Pune map area from OpenStreetMap and rewrites `backend/data/stations.json`
 (your old sample file is kept as `stations.sample.json`). Real: location, name, brand. **Not** in OpenStreetMap:
 prices and, in India, mostly ethanol blends. So each pump is marked `price_source: "estimate"` and
-`blends_verified: false` unless OSM has `fuel:e10 / fuel:e20 / fuel:octane_95` tags for it. Without tags, E20 is *assumed* (`blends_assumed: true`) because the Ministry says E20 is the standard petrol; change it with `--default-blends`.
+`blends_verified: false` unless OSM has `fuel:e10 / fuel:e20 / fuel:octane_95` tags for it. Without tags, E20 is *assumed* (`blends_assumed: true`) because India reached 20% blending in 2025-26 and consumers cannot choose between blends at the pump (PIB FAQ, 10 Jul 2026); change it with `--default-blends`.
 
 Pumps you have checked yourself go in `backend/data/station_overrides.json`, keyed by pump id (shown in the OSM link):
 

@@ -66,7 +66,9 @@ def add_report(path: str, station_id: str, blend: str, available: bool,
             "price_per_litre": price_per_litre, "created_at": created}
 
 
-def list_reports(path: str, station_id: Optional[str] = None, limit: int = 500) -> list:
+def list_reports(path: str, station_id: Optional[str] = None, limit: int = 500,
+                 with_client: bool = False) -> list:
+    """Return reports newest-first. `with_client=True` is for internal scoring only."""
     sql, args = "SELECT * FROM reports", []
     if station_id:
         sql += " WHERE station_id=?"
@@ -75,9 +77,15 @@ def list_reports(path: str, station_id: Optional[str] = None, limit: int = 500) 
     args.append(limit)
     with closing(_connect(path)) as conn:
         rows = conn.execute(sql, args).fetchall()
-    return [{"id": r["id"], "station_id": r["station_id"], "blend": r["blend"],
-             "available": bool(r["available"]), "price_per_litre": r["price_per_litre"],
-             "created_at": r["created_at"]} for r in rows]   # client_id is never returned
+    out = []
+    for r in rows:
+        item = {"id": r["id"], "station_id": r["station_id"], "blend": r["blend"],
+                "available": bool(r["available"]), "price_per_litre": r["price_per_litre"],
+                "created_at": r["created_at"]}
+        if with_client:
+            item["client_id"] = r["client_id"]
+        out.append(item)
+    return out   # client_id is never returned unless explicitly requested internally
 
 
 def count_reports(path: str) -> int:
